@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard - Al-Hidaya Islamic Institute</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#1a5f3f',
+                        secondary: '#3498db',
+                        accent: '#e8c872',
+                        success: '#2ecc71',
+                        warning: '#f39c12',
+                        danger: '#e74c3c'
+                    },
+                    fontFamily: {
+                        'arabic': ['Amiri', 'serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .font-arabic { font-family: 'Amiri', serif; }
+        .transition-all { transition: all 0.3s ease; }
+    </style>
+</head>
+<body class="font-sans text-gray-800 bg-gray-50 overflow-x-hidden">
+    <!-- Header -->
+    <header class="bg-primary text-white sticky top-0 z-50 shadow-lg">
+        <div class="bg-black bg-opacity-10 py-2">
+            <div class="container mx-auto px-5">
+                <div class="flex justify-between items-center text-sm">
+                    <div class="flex gap-4">
+                        <span><i class="fas fa-phone"></i> +123 456 7890</span>
+                        <span><i class="fas fa-envelope"></i> info@alhidaya.edu</span>
+                    </div>
+                    <div class="flex gap-4">
+                        <a href="#" class="hover:text-accent transition-all"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="hover:text-accent transition-all"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="hover:text-accent transition-all"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="hover:text-accent transition-all"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="py-4">
+            <div class="container mx-auto px-5">
+                <div class="flex justify-between items-center">
+                    <a href="index.html" class="flex items-center text-2xl font-bold text-white no-underline">
+                        <i class="fas fa-book-quran text-accent text-3xl mr-3"></i>
+                        <span class="logo-text">Al-Hidaya Institute</span>
+                    </a>
+                    <button class="language-toggle bg-transparent border border-white text-white px-4 py-2 rounded-full cursor-pointer hover:bg-white hover:text-primary transition-all font-medium" id="languageToggle">العربية</button>
+                    <button class="mobile-menu-toggle bg-none border-none text-white text-2xl cursor-pointer md:hidden" id="mobileMenuToggle">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <nav class="bg-black bg-opacity-10 py-3">
+            <div class="container mx-auto px-5">
+                <ul class="flex justify-center gap-8 list-none hidden md:flex" id="mainMenu">
+                    <li><a href="index.html" class="text-white no-underline font-medium hover:text-accent transition-all relative nav-link">Home</a></li>
+                    <li><a href="about.html" class="text-white no-underline font-medium hover:text-accent transition-all relative nav-link">About</a></li>
+                    <li><a href="programs.html" class="text-white no-underline font-medium hover:text-accent transition-all relative nav-link">Programs</a></li>
+                    <li><a href="blog.html" class="text-white no-underline font-medium hover:text-accent transition-all relative nav-link">Blog</a></li>
+                    <li><a href="gallery.html" class="text-white no-underline font-medium hover:text-accent transition-all relative nav-link">Gallery</a></li>
+                    <li><a href="contact.html" class="text-white no-underline font-medium hover:text-accent transition-all relative nav-link">Contact</a></li>
+                    <li><a href="dashboard.html" class="text-white no-underline font-medium hover:text-accent transition-all relative nav-link active">Dashboard</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Dashboard Section -->
+    <section class="py-10 min-h-screen">
+        <div class="container mx-auto px-5">
+            <div class="grid grid-cols-1 lg:grid-cols-4 gap-8">
+                <!-- Sidebar -->
+                <div class="lg:col-span-1">
+                    <div class="bg-white rounded-xl p-6 shadow-md">
+                        <div class="text-center mb-6 pb-6 border-b">
+                            <img src="https://picsum.photos/seed/student-avatar/150/150.jpg" alt="Student Avatar" class="w-24 h-24 rounded-full mx-auto mb-4">
+                            <h3 class="text-lg font-semibold text-primary" id="studentName">Ahmed Hassan</h3>
+                            <p class="text-sm text-gray-600" data-en="Student ID: #2023001" data-ar="رقم الطالب: #2023001">Student ID: #2023001</p>
+                        </div>
+                        <ul class="list-none">
+                            <li class="mb-2"><a href="#" class="block px-4 py-3 text-gray-700 no-underline rounded-lg hover:bg-primary hover:text-white transition-all active" data-en="Dashboard" data-ar="لوحة التحكم">Dashboard</a></li>
+                            <li class="mb-2"><a href="#" class="block px-4 py-3 text-gray-700 no-underline rounded-lg hover:bg-primary hover:text-white transition-all" data-en="My Courses" data-ar="دوراتي">My Courses</a></li>
+                            <li class="mb-2"><a href="#" class="block px-4 py-3 text-gray-700 no-underline rounded-lg hover:bg-primary hover:text-white transition-all" data-en="Progress" data-ar="التقدم">Progress</a></li>
+                            <li class="mb-2"><a href="#" class="block px-4 py-3 text-gray-700 no-underline rounded-lg hover:bg-primary hover:text-white transition-all" data-en="Schedule" data-ar="الجدول الزمني">Schedule</a></li>
+                            <li class="mb-2"><a href="#" class="block px-4 py-3 text-gray-700 no-underline rounded-lg hover:bg-primary hover:text-white transition-all" data-en="Certificates" data-ar="الشهادات">Certificates</a></li>
+                            <li class="mb-2"><a href="#" class="block px-4 py-3 text-gray-700 no-underline rounded-lg hover:bg-primary hover:text-white transition-all" data-en="Profile" data-ar="الملف الشخصي">Profile</a></li>
+                            <li class="mb-2"><a href="index.html" id="logoutBtn" class="block px-4 py-3 text-gray-700 no-underline rounded-lg hover:bg-danger hover:text-white transition-all" data-en="Logout" data-ar="تسجيل الخروج">Logout</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- Main Content -->
+                <div class="lg:col-span-3">
+                    <div class="bg-white rounded-xl p-8 shadow-md">
+                        <div class="flex justify-between items-center mb-8 pb-6 border-b">
+                            <h2 class="text-3xl text-primary" data-en="Student Dashboard" data-ar="لوحة تحكم الطالب">Student Dashboard</h2>
+                            <div>
+                                <span data-en="Welcome back," data-ar="مرحبا بعودتك،">Welcome back,</span>
+                                <strong class="text-primary" id="studentNameHeader">Ahmed Hassan</strong>
+                            </div>
+                        </div>
+                        
+                        <!-- Progress Overview -->
+                        <div class="mb-10">
+                            <h3 class="text-2xl mb-6 text-primary" data-en="Progress Overview" data-ar="نظرة عامة على التقدم">Progress Overview</h3>
+                            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                                <div class="bg-gray-50 p-6 rounded-xl flex items-center gap-4">
+                                    <div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center text-white">
+                                        <i class="fas fa-book-quran"></i>
+                                    </div>
+                                    <div class="flex-1">
+                                        <h4 class="font-semibold text-primary" data-en="Quran Memorization" data-ar="حفظ القرآن">Quran Memorization</h4>
+                                        <div class="w-full bg-gray-200 rounded-full h-2 mt-2">
+                                            <div class="bg-success h-2 rounded-full" style="width: 65%"></div>
+                                        </div>
+                                        <p class="text-sm text-gray-600 mt-1" data-en="65% Complete - 13 of 20 Juz" data-ar="65% مكتمل - 13 من 20 جزء">65% Complete - 13 of 20 Juz</p>
+                                    </div>
+                                </div>
+                                <div class="bg-gray-50 p-6 rounded-xl flex items-center gap-4">
+                                    <div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center text-white">
+                                        <i class="fas fa-microphone"></i>
+                                    </div>
+                                    <div class="flex-1">
+                                        <h4 class="font-semibold text-primary" data-en="Recitation Skills" data-ar="مهارات التلاوة">Recitation Skills</h4>
+                                        <div class="w-full bg-gray-200 rounded-full h-2 mt-2">
+                                            <div class="bg-success h-2 rounded-full" style="width: 80%"></div>
+                                        </div>
+                                        <p class="text-sm text-gray-600 mt-1" data-en="80% Proficiency" data-ar="80% إتقان">80% Proficiency</p>
+                                    </div>
+                                </div>
+                                <div class="bg-gray-50 p-6 rounded-xl flex items-center gap-4">
+                                    <div class="w-12 h-12 bg-primary rounded-full flex items-center justify-center text-white">
+                                        <i class="fas fa-graduation-cap"></i>
+                                    </div>
+                                    <div class="flex-1">
+                                        <h4 class="font-semibold text-primary" data-en="Islamic Studies" data-ar="الدراسات الإسلامية">Islamic Studies</h4>
+                                        <div class="w-full bg-gray-200 rounded-full h-2 mt-2">
+                                            <div class="bg-success h-2 rounded-full" style="width: 70%"></div>
+                                        </div>
+                                        <p class="text-sm text-gray-600 mt-1" data-en="70% Complete - 7 of 10 Modules" data-ar="70% مكتمل - 7 من 10 وحدات">70% Complete - 7 of 10 Modules</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Recent Activities -->
+                        <div class="mb-10">
+                            <h3 class="text-2xl mb-6 text-primary" data-en="Recent Activities" data-ar="الأنشطة الأخيرة">Recent Activities</h3>
+                            <div class="bg-gray-50 p-6 rounded-xl space-y-4">
+                                <div class="flex items-center gap-4 pb-4 border-b">
+                                    <div class="w-10 h-10 bg-success rounded-full flex items-center justify-center text-white">
+                                        <i class="fas fa-check-circle"></i>
+                                    </div>
+                                    <div class="flex-1">
+                                        <h4 class="font-semibold" data-en="Completed Juz 14 Memorization" data-ar="إكمال حفظ الجزء 14">Completed Juz 14 Memorization</h4>
+                                        <p class="text-sm text-gray-600" data-en="March 15, 2023 - 10:30 AM" data-ar="15 مارس 2023 - 10:30 صباحًا">March 15, 2023 - 10:30 AM</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-center gap-4 pb-4 border-b">
+                                    <div class="w-10 h-10 bg-warning rounded-full flex items-center justify-center text-white">
+                                        <i class="fas fa-trophy"></i>
+                                    </div>
+                                    <div class="flex-1">
+                                        <h4 class="font-semibold" data-en="Achieved Excellence in Recitation" data-ar="تحقيق التميز في التلاوة">Achieved Excellence in Recitation</h4>
+                                        <p class="text-sm text-gray-600" data-en="March 12, 2023 - 2:00 PM" data-ar="12 مارس 2023 - 2:00 مساءً">March 12, 2023 - 2:00 PM</p>
+                                    </div>
+                                </div>
+                                <div class="flex items-center gap-4">
+                                    <div class="w-10 h-10 bg-primary rounded-full flex items-center justify-center text-white">
+                                        <i class="fas fa-book"></i>
+                                    </div>
+                                    <div class="flex-1">
+                                        <h4 class="font-semibold" data-en="Submitted Islamic Studies Assignment" data-ar="تقديم مهمة الدراسات الإسلامية">Submitted Islamic Studies Assignment</h4>
+                                        <p class="text-sm text-gray-600" data-en="March 10, 2023 - 4:30 PM" data-ar="10 مارس 2023 - 4:30 مساءً">March 10, 2023 - 4:30 PM</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Upcoming Classes -->
+                        <div class="mb-10">
+                            <h3 class="text-2xl mb-6 text-primary" data-en="Upcoming Classes" data-ar="الفصول القادمة">Upcoming Classes</h3>
+                            <div class="bg-gray-50 p-6 rounded-xl space-y-4">
+                                <div class="bg-white p-4 rounded-lg flex items-center gap-4">
+                                    <div class="text-center min-w-[80px]">
+                                        <h4 class="text-lg font-semibold text-primary">10:00 AM</h4>
+                                        <p class="text-sm text-gray-600" data-en="Monday" data-ar="الاثنين">Monday</p>
+                                    </div>
+                                    <div class="flex-1">
+                                        <h4 class="font-semibold text-primary" data-en="Quran Memorization" data-ar="حفظ القرآن">Quran Memorization</h4>
+                                        <p class="text-sm text-gray-600" data-en="with Sheikh Abdullah" data-ar="مع الشيخ عبدالله">with Sheikh Abdullah</p>
+                                    </div>
+                                    <button class="px-4 py-2 bg-primary text-white rounded-full text-sm font-medium hover:bg-accent transition-all" data-en="Join" data-ar="انضم">Join</button>
+                                </div>
+                                <div class="bg-white p-4 rounded-lg flex items-center gap-4">
+                                    <div class="text-center min-w-[80px]">
+                                        <h4 class="text-lg font-semibold text-primary">2:00 PM</h4>
+                                        <p class="text-sm text-gray-600" data-en="Wednesday" data-ar="الأربعاء">Wednesday</p>
+                                    </div>
+                                    <div class="flex-1">
+                                        <h4 class="font-semibold text-primary" data-en="Recitation Practice" data-ar="ممارسة التلاوة">Recitation Practice</h4>
+                                        <p class="text-sm text-gray-600" data-en="with Ustadha Fatima" data-ar="مع الأستاذة فاطمة">with Ustadha Fatima</p>
+                                    </div>
+                                    <button class="px-4 py-2 bg-primary text-white rounded-full text-sm font-medium hover:bg-accent transition-all" data-en="Join" data-ar="انضم">Join</button>
+                                </div>
+                                <div class="bg-white p-4 rounded-lg flex items-center gap-4">
+                                    <div class="text-center min-w-[80px]">
+                                        <h4 class="text-lg font-semibold text-primary">4:00 PM</h4>
+                                        <p class="text-sm text-gray-600" data-en="Friday" data-ar="الجمعة">Friday</p>
+                                    </div>
+                                    <div class="flex-1">
+                                        <h4 class="font-semibold text-primary" data-en="Islamic Studies" data-ar="الدراسات الإسلامية">Islamic Studies</h4>
+                                        <p class="text-sm text-gray-600" data-en="with Sheikh Omar" data-ar="مع الشيخ عمر">with Sheikh Omar</p>
+                                    </div>
+                                    <button class="px-4 py-2 bg-primary text-white rounded-full text-sm font-medium hover:bg-accent transition-all" data-en="Join" data-ar="انضم">Join</button>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <!-- Achievements -->
+                        <div>
+                            <h3 class="text-2xl mb-6 text-primary" data-en="Achievements" data-ar="الإنجازات">Achievements</h3>
+                            <div class="grid grid-cols-2 md:grid-cols-4 gap-6">
+                                <div class="bg-gray-50 p-6 rounded-xl text-center hover:shadow-lg transform hover:-translate-y-2 transition-all">
+                                    <i class="fas fa-medal text-4xl text-accent mb-3"></i>
+                                    <h4 class="font-semibold text-primary" data-en="First Juz" data-ar="الجزء الأول">First Juz</h4>
+                                    <p class="text-sm text-gray-600" data-en="Completed" data-ar="مكتمل">Completed</p>
+                                </div>
+                                <div class="bg-gray-50 p-6 rounded-xl text-center hover:shadow-lg transform hover:-translate-y-2 transition-all">
+                                    <i class="fas fa-star text-4xl text-accent mb-3"></i>
+                                    <h4 class="font-semibold text-primary" data-en="Perfect Attendance" data-ar="حضور مثالي">Perfect Attendance</h4>
+                                    <p class="text-sm text-gray-600" data-en="3 Months" data-ar="3 أشهر">3 Months</p>
+                                </div>
+                                <div class="bg-gray-50 p-6 rounded-xl text-center hover:shadow-lg transform hover:-translate-y-2 transition-all">
+                                    <i class="fas fa-certificate text-4xl text-accent mb-3"></i>
+                                    <h4 class="font-semibold text-primary" data-en="Tajweed Expert" data-ar="خبير التجويد">Tajweed Expert</h4>
+                                    <p class="text-sm text-gray-600" data-en="Level 2" data-ar="المستوى 2">Level 2</p>
+                                </div>
+                                <div class="bg-gray-50 p-6 rounded-xl text-center opacity-60">
+                                    <i class="fas fa-lock text-4xl text-gray-400 mb-3"></i>
+                                    <h4 class="font-semibold text-gray-600" data-en="Hafiz" data-ar="حافظ">Hafiz</h4>
+                                    <p class="text-sm text-gray-500" data-en="Locked" data-ar="مقفل">Locked</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

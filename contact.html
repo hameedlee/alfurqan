@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us - Al-Hidaya Islamic Institute</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-top">
+            <div class="container">
+                <div class="contact-info">
+                    <span><i class="fas fa-phone"></i> +123 456 7890</span>
+                    <span><i class="fas fa-envelope"></i> info@alhidaya.edu</span>
+                </div>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-facebook"></i></a>
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-instagram"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="header-main">
+            <div class="container">
+                <a href="index.html" class="logo">
+                    <i class="fas fa-book-quran"></i>
+                    <span class="logo-text">Al-Hidaya Institute</span>
+                </a>
+                <button class="language-toggle" id="languageToggle">العربية</button>
+                <button class="mobile-menu-toggle" id="mobileMenuToggle">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+        <nav>
+            <div class="container">
+                <ul id="mainMenu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="programs.html" class="nav-link">Programs</a></li>
+                    <li><a href="blog.html" class="nav-link">Blog</a></li>
+                    <li><a href="gallery.html" class="nav-link">Gallery</a></li>
+                    <li><a href="contact.html" class="nav-link active">Contact</a></li>
+                    <li><a href="dashboard.html" class="nav-link">Dashboard</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 data-en="Contact Us" data-ar="اتصل بنا">Contact Us</h1>
+            <p data-en="Get in touch with us for inquiries, registrations, or more information" data-ar="تواصل معنا للاستفسارات أو التسجيل أو للمزيد من المعلومات">Get in touch with us for inquiries, registrations, or more information</p>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info">
+                    <h3 data-en="Contact Information" data-ar="معلومات الاتصال">Contact Information</h3>
+                    <div class="contact-info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <div>
+                            <h4 data-en="Address" data-ar="العنوان">Address</h4>
+                            <p data-en="123 Islamic Education Street, City, Country" data-ar="123 شارع التعليم الإسلامي، المدينة، البلد">123 Islamic Education Street, City, Country</p>
+                        </div>
+                    </div>
+                    <div class="contact-info-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <h4 data-en="Phone" data-ar="الهاتف">Phone</h4>
+                            <p>+123 456 7890</p>
+                            <p>+123 456 7891</p>
+                        </div>
+                    </div>
+                    <div class="contact-info-item">
+                        <i class="fas fa-envelope"></i>
+                        <div>
+                            <h4 data-en="Email" data-ar="البريد الإلكتروني">Email</h4>
+                            <p>info@alhidaya.edu</p>
+                            <p>admissions@alhidaya.edu</p>
+                        </div>
+                    </div>
+                    <div class="contact-info-item">
+                        <i class="fas fa-clock"></i>
+                        <div>
+                            <h4 data-en="Office Hours" data-ar="ساعات العمل">Office Hours</h4>
+                            <p data-en="Monday - Friday: 9:00 AM - 6:00 PM" data-ar="الاثنين - الجمعة: 9:00 صباحًا - 6:00 مساءً">Monday - Friday: 9:00 AM - 6:00 PM</p>
+                            <p data-en="Saturday: 9:00 AM - 2:00 PM" data-ar="السبت: 9:00 صباحًا - 2:00 مساءً">Saturday: 9:00 AM - 2:00 PM</p>
+                            <p data-en="Sunday: Closed" data-ar="الأحد: مغلق">Sunday: Closed</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form">
+                    <h3 data-en="Send Us a Message" data-ar="أرسل لنا رسالة">Send Us a Message</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name" data-en="Your Name" data-ar="اسمك">Your Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email" data-en="Your Email" data-ar="بريدك الإلكتروني">Your Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone" data-en="Phone Number" data-ar="رقم الهاتف">Phone Number</label>
+                            <input type="tel" id="phone" name="phone">
+                        </div>
+                        <div class="form-group">
+                            <label for="subject" data-en="Subject" data-ar="الموضوع">Subject</label>
+                            <select id="subject" name="subject" required>
+                                <option value="" data-en="Select a subject" data-ar="اختر موضوعًا">Select a subject</option>
+                                <option value="admission" data-en="Admission Inquiry" data-ar="استفسار القبول">Admission Inquiry</option>
+                                <option value="program" data-en="Program Information" data-ar="معلومات البرنامج">Program Information</option>
+                                <option value="general" data-en="General Inquiry" data-ar="استفسار عام">General Inquiry</option>
+                                <option value="feedback" data-en="Feedback" data-ar="ملاحظات">Feedback</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message" data-en="Message" data-ar="الرسالة">Message</label>
+                            <textarea id="message" name="message" required></textarea>
+                        </div>
+                        <button type="submit" class="btn" data-en="Send Message" data-ar="إرسال الرسالة">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="map-section">
+        <div class="container">
+            <div class="section-title">
+                <h2 data-en="Find Us" data-ar="اعثر علينا">Find Us</h2>
+                <p data-en="Visit our institute for a tour and consultation" data-ar="زر معهدنا لجولة واستشارة">Visit our institute for a tour and consultation</p>
+            </div>
+            <div class="map-container">
+                <iframe 
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3024.2219901290355!2d-74.00369368400567!3d40.71312937933039!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x89c25a316bb4b1c7%3A0x4e6c5e6c5e6c5e6c!2s123%20Islamic%20Education%20St%2C%20New%20York%2C%20NY%2010001!5e0!3m2!1sen!2sus!4v1234567890"
+                    width="100%" 
+                    height="450" 
+                    style="border:0; border-radius: 10px;" 
+                    allowfullscreen="" 
+                    loading="lazy">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <div class="section-title">
+                <h2 data-en="Frequently Asked Questions" data-ar="الأسئلة الشائعة">Frequently Asked Questions</h2>
+                <p data-en="Find answers to common questions about our programs" data-ar="ابحث عن إجابات للأسئلة الشائعة حول برامجنا">Find answers to common questions about our programs</p>
+            </div>
+            <div class="faq-items">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3 data-en="What is the minimum age for enrollment?" data-ar="ما هو الحد الأدنى للسن للتسجيل؟">What is the minimum age for enrollment?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p data-en="We accept students from age 5 for our basic programs. For advanced Quran memorization, we recommend starting at age 7." data-ar="نقبل الطلاب من سن 5 لبرامجنا الأساسية. لحفظ القرآن المتقدم، نوصي بالبدء من سن 7.">We accept students from age 5 for our basic programs. For advanced Quran memorization, we recommend starting at age 7.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3 data-en="Do you offer online classes?" data-ar="هل تقدمون فصول عبر الإنترنت؟">Do you offer online classes?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p data-en="Yes, we offer online classes for Quran memorization and Islamic studies. Contact us for more information about our online programs." data-ar="نعم، نقدم فصول عبر الإنترنت لحفظ القرآن والدراسات الإسلامية. تواصل معنا لمزيد من المعلومات حول برامجنا عبر الإنترنت.">Yes, we offer online classes for Quran memorization and Islamic studies. Contact us for more information about our online programs.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3 data-en="What is the class size?" data-ar="ما هو حجم الفصل؟">What is the class size?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p data-en="We maintain small class sizes of 10-15 students to ensure personalized attention and effective learning." data-ar="نحافظ على أحجام فصول صغيرة من 10-15 طالبًا لضمان الاهتمام الشخصي والتعلم الفعال.">We maintain small class sizes of 10-15 students to ensure personalized attention and effective learning.</p>
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <h3 data-en="Are there any prerequisites for the programs?" data-ar="هل هناك متطلبات مسبقة للبرامج؟">Are there any prerequisites for the programs?</h3>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p data-en="No prior knowledge is required for our basic programs. For advanced courses, we may require an assessment to determine the appropriate level." data-ar="لا توجد معرفة مسبقة مطلوبة لبرامجنا الأساسية. للدورات المتقدمة، قد نطلب تقييمًا لتحديد المستوى المناسب.">No prior knowledge is required for our basic programs. For advanced courses, we may require an assessment to determine the appropriate level.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-widget">
+                    <h3 data-en="Al-Hidaya Institute" data-ar="معهد الهداية">Al-Hidaya Institute</h3>
+                    <p data-en="Empowering minds and hearts through Quranic education and Islamic teachings." data-ar="تمكين العقول والقلوب من خلال التعليم القرآني والتعاليم الإسلامية.">Empowering minds and hearts through Quranic education and Islamic teachings.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="footer-widget">
+                    <h3 data-en="Quick Links" data-ar="روابط سريعة">Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html" data-en="Home" data-ar="الرئيسية">Home</a></li>
+                        <li><a href="about.html" data-en="About Us" data-ar="من نحن">About Us</a></li>
+                        <li><a href="programs.html" data-en="Programs" data-ar="البرامج">Programs</a></li>
+                        <li><a href="blog.html" data-en="Blog" data-ar="المدونة">Blog</a></li>
+                        <li><a href="contact.html" data-en="Contact" data-ar="اتصل بنا">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-widget">
+                    <h3 data-en="Programs" data-ar="البرامج">Programs</h3>
+                    <ul>
+                        <li><a href="programs.html" data-en="Quran Memorization" data-ar="حفظ القرآن">Quran Memorization</a></li>
+                        <li><a href="programs.html" data-en="Ten Modes of Recitation" data-ar="القراءات العشر">Ten Modes of Recitation</a></li>
+                        <li><a href="programs.html" data-en="Islamic Studies" data-ar="الدراسات الإسلامية">Islamic Studies</a></li>
+                        <li><a href="programs.html" data-en="Weekend Classes" data-ar="فصول عطلة نهاية الأسبوع">Weekend Classes</a></li>
+                        <li><a href="programs.html" data-en="Online Courses" data-ar="دورات عبر الإنترنت">Online Courses</a></li>
+                    </ul>
+                </div>
+                <div class="footer-widget">
+                    <h3 data-en="Newsletter" data-ar="النشرة الإخبارية">Newsletter</h3>
+                    <p data-en="Subscribe to our newsletter for updates and news." data-ar="اشترك في نشرتنا الإخبارية للحصول على التحديثات والأخبار.">Subscribe to our newsletter for updates and news.</p>
+                    <form id="newsletterForm">
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <button type="submit" class="btn" data-en="Subscribe" data-ar="اشترك">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-en="&copy; 2023 Al-Hidaya Islamic Institute. All Rights Reserved." data-ar="&copy; 2023 معهد الهداية الإسلامي. جميع الحقوق محفوظة.">&copy; 2023 Al-Hidaya Islamic Institute. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

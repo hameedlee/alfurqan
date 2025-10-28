@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - Al-Hidaya Islamic Institute</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#1a5f3f',
+                        secondary: '#3498db',
+                        accent: '#e8c872',
+                        success: '#2ecc71',
+                        warning: '#f39c12',
+                        danger: '#e74c3c'
+                    },
+                    fontFamily: {
+                        'arabic': ['Amiri', 'serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .font-arabic { font-family: 'Amiri', serif; }
+        .transition-all { transition: all 0.3s ease; }
+    </style>
+</head>
+<body class="font-sans text-gray-800 bg-white overflow-x-hidden">
+    <!-- Header -->
+    <header class="bg-primary text-white sticky top-0 z-50 shadow-lg">
+        <div class="bg-black bg-opacity-10 py-2">
+            <div class="container mx-auto px-5">
+                <div class="flex justify-between items-center text-sm">
+                    <div class="flex gap-4">
+                        <span><i class="fas fa-phone"></i> +123 456 7890</span>
+                        <span><i class="fas fa-envelope"></i> info@alhidaya.edu</span>
+                    </div>
+                    <div class="flex gap-4">
+                        <a href="#" class="hover:text-accent transition-all"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="hover:text-accent transition-all"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="hover:text-accent transition-all"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="hover:text-accent transition-all"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="py-4">
+            <div class="container mx-auto px-5">
+                <div class="flex justify-between items-center">
+                    <a href="index.html" class="flex items-center text-2xl font-bold text-white no-underline">
+                        <i class="fas fa-book-quran text-accent text-3xl mr-3"></i>
+                        <span class="logo-text">Al-Hidaya Institute</span>
+                    </a>
+                    <button class="language-toggle bg-transparent border border-white text-white px-4 py-2 rounded-full cursor-pointer hover:bg-white hover:text-primary transition-all font-medium" id="languageToggle">العربية</button>
+                    <button class="mobile-menu-toggle bg-none border-none text-white text-2xl cursor-pointer md:hidden" id="mobileMenuToggle">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <nav class="bg-black bg-opacity-10 py-3">
+            <div class="container mx-auto px-5">
+                <ul class="flex justify-center gap-8 list-none hidden md:flex" id="mainMenu">
+                    <li><a href="index.html" class="text-white no-underline font-medium hover:text-accent transition-all relative nav-link">Home</a></li>
+                    <li><a href="about.html" class="text-white no-underline font-medium hover:text-accent transition-all relative nav-link">About</a></li>
+                    <li><a href="programs.html" class="text-white no-underline font-medium hover:text-accent transition-all relative nav-link">Programs</a></li>
+                    <li><a href="blog.html" class="text-white no-underline font-medium hover:text-accent transition-all relative nav-link active">Blog</a></li>
+                    <li><a href="gallery.html" class="text-white no-underline font-medium hover:text-accent transition-all relative nav-link">Gallery</a></li>
+                    <li><a href="contact.html" class="text-white no-underline font-medium hover:text-accent transition-all relative nav-link">Contact</a></li>
+                    <li><a href="dashboard.html" class="text-white no-underline font-medium hover:text-accent transition-all relative nav-link">Dashboard</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="relative bg-cover bg-center text-white py-40 text-center" style="background-image: linear-gradient(rgba(26, 95, 63, 0.8), rgba(26, 95, 63, 0.8)), url('https://picsum.photos/seed/page-header/1920/400.jpg');">
+        <div class="container mx-auto px-5">
+            <h1 class="text-5xl mb-4" data-en="Blog & News" data-ar="المدونة والأخبار">Blog & News</h1>
+            <p class="text-xl max-w-3xl mx-auto" data-en="Stay updated with our latest articles on Islamic education and events" data-ar="ابق على اطلاع بأحدث مقالاتنا حول التعليم الإسلامي والفعاليات">Stay updated with our latest articles on Islamic education and events</p>
+        </div>
+    </section>
+
+    <!-- Blog Section -->
+    <section class="py-20">
+        <div class="container mx-auto px-5">
+            <div class="flex justify-center gap-4 mb-10 flex-wrap">
+                <button class="filter-btn px-6 py-2 bg-white border-2 border-primary text-primary rounded-full font-medium hover:bg-primary hover:text-white transition-all active" data-filter="all" data-en="All" data-ar="الكل">All</button>
+                <button class="filter-btn px-6 py-2 bg-white border-2 border-primary text-primary rounded-full font-medium hover:bg-primary hover:text-white transition-all" data-filter="education" data-en="Education" data-ar="التعليم">Education</button>
+                <button class="filter-btn px-6 py-2 bg-white border-2 border-primary text-primary rounded-full font-medium hover:bg-primary hover:text-white transition-all" data-filter="events" data-en="Events" data-ar="الفعاليات">Events</button>
+                <button class="filter-btn px-6 py-2 bg-white border-2 border-primary text-primary rounded-full font-medium hover:bg-primary hover:text-white transition-all" data-filter="ramadan" data-en="Ramadan" data-ar="رمضان">Ramadan</button>
+            </div>
+            
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <article class="blog-post bg-white rounded-xl overflow-hidden shadow-md hover:shadow-2xl transform hover:-translate-y-1 transition-all" data-category="ramadan">
+                    <div class="h-48 bg-cover bg-center" style="background-image: url('https://picsum.photos/seed/ramadan-preparation/400/300.jpg');"></div>
+                    <div class="p-6">
+                        <h3 class="text-xl mb-4 text-primary" data-en="Preparing for Ramadan: A Spiritual Guide" data-ar="الاستعداد لرمضان: دليل روحي">Preparing for Ramadan: A Spiritual Guide</h3>
+                        <p class="mb-4" data-en="Discover practical tips and spiritual guidance to make the most of the blessed month of Ramadan. Learn about the importance of fasting, prayer, and charity during this holy month." data-ar="اكتشف نصائح عملية وإرشادات روحية للاستفادة القصوى من شهر رمضان المبارك. تعرف على أهمية الصلاة والصيام والصدقة خلال هذا الشهر المقدس.">Discover practical tips and spiritual guidance to make the most of the blessed month of Ramadan. Learn about the importance of fasting, prayer, and charity during this holy month.</p>
+                        <div class="flex justify-between text-sm text-gray-600 mb-4 flex-wrap gap-2">
+                            <span><i class="fas fa-calendar"></i> March 15, 2023</span>
+                            <span><i class="fas fa-user"></i> Admin</span>
+                            <span><i class="fas fa-tag"></i> Ramadan</span>
+                        </div>
+                        <a href="#" class="inline-block px-6 py-2 bg-primary text-white no-underline rounded-full font-medium hover:bg-accent transition-all" data-en="Read More" data-ar="اقرأ المزيد">Read More</a>
+                    </div>
+                </article>
+                
+                <article class="blog-post bg-white rounded-xl overflow-hidden shadow-md hover:shadow-2xl transform hover:-translate-y-1 transition-all" data-category="education">
+                    <div class="h-48 bg-cover bg-center" style="background-image: url('https://picsum.photos/seed/quran-memorization-tips/400/300.jpg');"></div>
+                    <div class="p-6">
+                        <h3 class="text-xl mb-4 text-primary" data-en="Effective Techniques for Quran Memorization" data-ar="تقنيات فعالة لحفظ القرآن">Effective Techniques for Quran Memorization</h3>
+                        <p class="mb-4" data-en="Learn proven methods and strategies to enhance your Quran memorization journey. This article covers time-tested techniques used by successful Huffaz throughout Islamic history." data-ar="تعلم طرق واستراتيجيات مثبتة لتعزيز رحلة حفظ القرآن. تغطي هذه المقالة تقنيات مجربة عبر الزمن يستخدمها الحفاظ الناجحون عبر التاريخ الإسلامي.">Learn proven methods and strategies to enhance your Quran memorization journey. This article covers time-tested techniques used by successful Huffaz throughout Islamic history.</p>
+                        <div class="flex justify-between text-sm text-gray-600 mb-4 flex-wrap gap-2">
+                            <span><i class="fas fa-calendar"></i> March 10, 2023</span>
+                            <span><i class="fas fa-user"></i> Admin</span>
+                            <span><i class="fas fa-tag"></i> Education</span>
+                        </div>
+                        <a href="#" class="inline-block px-6 py-2 bg-primary text-white no-underline rounded-full font-medium hover:bg-accent transition-all" data-en="Read More" data-ar="اقرأ المزيد">Read More</a>
+                    </div>
+                </article>
+                
+                <article class="blog-post bg-white rounded-xl overflow-hidden shadow-md hover:shadow-2xl transform hover:-translate-y-1 transition-all" data-category="education">
+                    <div class="h-48 bg-cover bg-center" style="background-image: url('https://picsum.photos/seed/islamic-education-benefits/400/300.jpg');"></div>
+                    <div class="p-6">
+                        <h3 class="text-xl mb-4 text-primary" data-en="The Importance of Islamic Education in Modern Times" data-ar="أهمية التعليم الإسلامي في العصر الحديث">The Importance of Islamic Education in Modern Times</h3>
+                        <p class="mb-4" data-en="Explore why Islamic education remains crucial in today's rapidly changing world. Understand how Islamic teachings provide guidance and moral framework for contemporary challenges." data-ar="استكشف لماذا يظل التعليم الإسلامي حاسماً في العالم المتغير بسرعة اليوم. افهم كيف توفر التعاليم الإسلامية إرشادًا وإطارًا أخلاقيًا للتحديات المعاصرة.">Explore why Islamic education remains crucial in today's rapidly changing world. Understand how Islamic teachings provide guidance and moral framework for contemporary challenges.</p>
+                        <div class="flex justify-between text-sm text-gray-600 mb-4 flex-wrap gap-2">
+                            <span><i class="fas fa-calendar"></i> March 5, 2023</span>
+                            <span><i class="fas fa-user"></i> Admin</span>
+                            <span><i class="fas fa-tag"></i> Education</span>
+                        </div>
+                        <a href="#" class="inline-block px-6 py-2 bg-primary text-white no-underline rounded-full font-medium hover:bg-accent transition-all" data-en="Read More" data-ar="اقرأ المزيد">Read More</a>
+                    </div>
+                </article>
+                
+                <article class="blog-post bg-white rounded-xl overflow-hidden shadow-md hover:shadow-2xl transform hover:-translate-y-1 transition-all" data-category="events">
+                    <div class="h-48 bg-cover bg-center" style="background-image: url('https://picsum.photos/seed/annual-gathering/400/300.jpg');"></div>
+                    <div class="p-6">
+                        <h3 class="text-xl mb-4 text-primary" data-en="Annual Quran Competition 2023" data-ar="مسابقة القرآن السنوية 2023">Annual Quran Competition 2023</h3>
+                        <p class="mb-4" data-en="Join us for our annual Quran competition where students showcase their memorization and recitation skills. Register now to participate or attend this inspiring event." data-ar="انضم إلينا في مسابقتنا السنوية للقرآن حيث يعرض الطلاب مهاراتهم في الحفظ والتلاوة. سجل الآن للمشاركة أو حضور هذا الحدث الملهم.">Join us for our annual Quran competition where students showcase their memorization and recitation skills. Register now to participate or attend this inspiring event.</p>
+                        <div class="flex justify-between text-sm text-gray-600 mb-4 flex-wrap gap-2">
+                            <span><i class="fas fa-calendar"></i> February 28, 2023</span>
+                            <span><i class="fas fa-user"></i> Admin</span>
+                            <span><i class="fas fa-tag"></i> Events</span>
+                        </div>
+                        <a href="#" class="inline-block px-6 py-2 bg-primary text-white no-underline rounded-full font-medium hover:bg-accent transition-all" data-en="Read More" data-ar="اقرأ المزيد">Read More</a>
+                    </div>
+                </article>
+                
+                <article class="blog-post bg-white rounded-xl overflow-hidden shadow-md hover:shadow-2xl transform hover:-translate-y-1 transition-all" data-category="education">
+                    <div class="h-48 bg-cover bg-center" style="background-image: url('https://picsum.photos/seed/tajweed-rules/400/300.jpg');"></div>
+                    <div class="p-6">
+                        <h3 class="text-xl mb-4 text-primary" data-en="Understanding Tajweed: Rules and Application" data-ar="فهم التجويد: القواعد والتطبيق">Understanding Tajweed: Rules and Application</h3>
+                        <p class="mb-4" data-en="A comprehensive guide to Tajweed rules and their practical application in Quran recitation. Perfect for beginners and advanced students alike." data-ar="دليل شامل لقواعد التجويد وتطبيقها العملي في تلاوة القرآن. مثالي للمبتدئين والطلاب المتقدمين على حد سواء.">A comprehensive guide to Tajweed rules and their practical application in Quran recitation. Perfect for beginners and advanced students alike.</p>
+                        <div class="flex justify-between text-sm text-gray-600 mb-4 flex-wrap gap-2">
+                            <span><i class="fas fa-calendar"></i> February 20, 2023</span>
+                            <span><i class="fas fa-user"></i> Admin</span>
+                            <span><i class="fas fa-tag"></i> Education</span>
+                        </div>
+                        <a href="#" class="inline-block px-6 py-2 bg-primary text-white no-underline rounded-full font-medium hover:bg-accent transition-all" data-en="Read More" data-ar="اقرأ المزيد">Read More</a>
+                    </div>
+                </article>
+                
+                <article class="blog-post bg-white rounded-xl overflow-hidden shadow-md hover:shadow-2xl transform hover:-translate-y-1 transition-all" data-category="events">
+                    <div class="h-48 bg-cover bg-center" style="background-image: url('https://picsum.photos/seed/islamic-seminar/400/300.jpg');"></div>
+                    <div class="p-6">
+                        <h3 class="text-xl mb-4 text-primary" data-en="Islamic Parenting Seminar" data-ar="ندوة التربية الإسلامية">Islamic Parenting Seminar</h3>
+                        <p class="mb-4" data-en="Learn effective Islamic parenting strategies from renowned scholars. Topics include raising righteous children, Islamic values, and modern challenges." data-ar="تعلم استراتيجيات تربية إسلامية فعالة من علماء مشهورين. تشمل المواضيع تربية الأطفال الصالحين والقيم الإسلامية والتحديات الحديثة.">Learn effective Islamic parenting strategies from renowned scholars. Topics include raising righteous children, Islamic values, and modern challenges.</p>
+                        <div class="flex justify-between text-sm text-gray-600 mb-4 flex-wrap gap-2">
+                            <span><i class="fas fa-calendar"></i> February 15, 2023</span>
+                            <span><i class="fas fa-user"></i> Admin</span>
+                            <span><i class="fas fa-tag"></i> Events</span>
+                        </div>
+                        <a href="#" class="inline-block px-6 py-2 bg-primary text-white no-underline rounded-full font-medium hover:bg-accent transition-all" data-en="Read More" data-ar="اقرأ المزيد">Read More</a>
+                    </div>
+                </article>
+            </div>
+            
+            <!-- Pagination -->
+            <div class="flex justify-center gap-2 mt-12">
+                <a href="#" class="pagination-btn px-4 py-2 bg-primary text-white rounded-lg no-underline font-medium hover:bg-accent transition-all">1</a>
+                <a href="#" class="pagination-btn px-4 py-2 bg-white border border-primary text-primary rounded-lg no-underline font-medium hover:bg-primary hover:text-white transition-all">2</a>
+                <a href="#" class="pagination-btn px-4 py-2 bg-white border border-primary text-primary rounded-lg no-underline font-medium hover:bg-primary hover:text-white transition-all">3</a>
+                <a href="#" class="pagination-btn px-4 py-2 bg-white border border-primary text-primary rounded-lg no-underline font-medium hover:bg-primary hover:text-white transition-all">Next</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Newsletter Section -->
+    <section class="py-16 bg-primary text-white">
+        <div class="container mx-auto px-5">
+            <div class="text-center max-w-3xl mx-auto">
+                <h2 class="text-3xl mb-4" data-en="Subscribe to Our Newsletter" data-ar="اشترك في نشرتنا الإخبارية">Subscribe to Our Newsletter</h2>
+                <p class="text-lg mb-8" data-en="Get the latest articles and updates delivered to your inbox" data-ar="احصل على أحدث المقالات والتحديثات في صندوق الوارد الخاص بك">Get the latest articles and updates delivered to your inbox</p>
+                <form id="blogNewsletterForm" class="flex flex-col md:flex-row gap-4 max-w-md mx-auto">
+                    <input type="email" placeholder="Your Email" class="flex-1 px-4 py-3 rounded-lg text-gray-800" required>
+                    <button type="submit" class="px-8 py-3 bg-accent text-primary rounded-full font-semibold hover:bg-white transition-all" data-en="Subscribe" data-ar="اشترك">Subscribe</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-5">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <h3 class="text-xl mb-4 text-accent" data-en="Al-Hidaya Institute" data-ar="معهد الهداية">Al-Hidaya Institute</h3>
+                    <p class="mb-4" data-en="Empowering minds and hearts through Quranic education and Islamic teachings." data-ar="تمكين العقول والقلوب من خلال التعليم القرآني والتعاليم الإسلامية.">Empowering minds and hearts through Quranic education and Islamic teachings.</p>
+                    <div class="flex gap-4">
+                        <a href="#" class="hover:text-accent transition-all"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="hover:text-accent transition-all"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="hover:text-accent transition-all"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="hover:text-accent transition-all"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-xl mb-4 text-accent" data-en="Quick Links" data-ar="روابط سريعة">Quick Links</h3>
+                    <ul class="list-none">
+                        <li class="mb-2"><a href="index.html" class="text-gray-300 no-underline hover:text-accent transition-all" data-en="Home" data-ar="الرئيسية">Home</a></li>
+                        <li class="mb-2"><a href="about.html" class="text-gray-300 no-underline hover:text-accent transition-all" data-en="About Us" data-ar="من نحن">About Us</a></li>
+                        <li class="mb-2"><a href="programs.html" class="text-gray-300 no-underline hover:text-accent transition-all" data-en="Programs" data-ar="البرامج">Programs</a></li>
+                        <li class="mb-2"><a href="blog.html" class="text-gray-300 no-underline hover:text-accent transition-all" data-en="Blog" data-ar="المدونة">Blog</a></li>
+                        <li class="mb-2"><a href="contact.html" class="text-gray-300 no-underline hover:text-accent transition-all" data-en="Contact" data-ar="اتصل بنا">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl mb-4 text-accent" data-en="Programs" data-ar="البرامج">Programs</h3>
+                    <ul class="list-none">
+                        <li class="mb-2"><a href="programs.html" class="text-gray-300 no-underline hover:text-accent transition-all" data-en="Quran Memorization" data-ar="حفظ القرآن">Quran Memorization</a></li>
+                        <li class="mb-2"><a href="programs.html" class="text-gray-300 no-underline hover:text-accent transition-all" data-en="Ten Modes of Recitation" data-ar="القراءات العشر">Ten Modes of Recitation</a></li>
+                        <li class="mb-2"><a href="programs.html" class="text-gray-300 no-underline hover:text-accent transition-all" data-en="Islamic Studies" data-ar="الدراسات الإسلامية">Islamic Studies</a></li>
+                        <li class="mb-2"><a href="programs.html" class="text-gray-300 no-underline hover:text-accent transition-all" data-en="Weekend Classes" data-ar="فصول عطلة نهاية الأسبوع">Weekend Classes</a></li>
+                        <li class="mb-2"><a href="programs.html" class="text-gray-300 no-underline hover:text-accent transition-all" data-en="Online Courses" data-ar="دورات عبر الإنترنت">Online Courses</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl mb-4 text-accent" data-en="Newsletter" data-ar="النشرة الإخبارية">Newsletter</h3>
+                    <p class="mb-4" data-en="Subscribe to our newsletter for updates and news." data-ar="اشترك في نشرتنا الإخبارية للحصول على التحديثات والأخبار.">Subscribe to our newsletter for updates and news.</p>
+                    <form id="newsletterForm" class="flex flex-col gap-2">
+                        <input type="email" placeholder="Your Email" class="px-4 py-2 rounded-lg text-gray-800" required>
+                        <button type="submit" class="px-6 py-2 bg-accent text-primary rounded-full font-semibold hover:bg-white transition-all" data-en="Subscribe" data-ar="اشترك">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="text-center pt-8 border-t border-gray-700 text-sm">
+                <p data-en="&copy; 2023 Al-Hidaya Islamic Institute. All Rights Reserved." data-ar="&copy; 2023 معهد الهداية الإسلامي. جميع الحقوق محفوظة.">&copy; 2023 Al-Hidaya Islamic Institute. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

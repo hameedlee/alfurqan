@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Al-Hidaya Islamic Institute</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#1a5f3f',
+                        secondary: '#3498db',
+                        accent: '#e8c872',
+                        success: '#2ecc71',
+                        warning: '#f39c12',
+                        danger: '#e74c3c'
+                    },
+                    fontFamily: {
+                        'arabic': ['Amiri', 'serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .font-arabic { font-family: 'Amiri', serif; }
+        .transition-all { transition: all 0.3s ease; }
+    </style>
+</head>
+<body class="font-sans text-gray-800 bg-white overflow-x-hidden">
+    <!-- Header -->
+    <header class="bg-primary text-white sticky top-0 z-50 shadow-lg">
+        <div class="bg-black bg-opacity-10 py-2">
+            <div class="container mx-auto px-5">
+                <div class="flex justify-between items-center text-sm">
+                    <div class="flex gap-4">
+                        <span><i class="fas fa-phone"></i> +123 456 7890</span>
+                        <span><i class="fas fa-envelope"></i> info@alhidaya.edu</span>
+                    </div>
+                    <div class="flex gap-4">
+                        <a href="#" class="hover:text-accent transition-all"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="hover:text-accent transition-all"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="hover:text-accent transition-all"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="hover:text-accent transition-all"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="py-4">
+            <div class="container mx-auto px-5">
+                <div class="flex justify-between items-center">
+                    <a href="index.html" class="flex items-center text-2xl font-bold text-white no-underline">
+                        <i class="fas fa-book-quran text-accent text-3xl mr-3"></i>
+                        <span class="logo-text">Al-Hidaya Institute</span>
+                    </a>
+                    <button class="language-toggle bg-transparent border border-white text-white px-4 py-2 rounded-full cursor-pointer hover:bg-white hover:text-primary transition-all font-medium" id="languageToggle">العربية</button>
+                    <button class="mobile-menu-toggle bg-none border-none text-white text-2xl cursor-pointer md:hidden" id="mobileMenuToggle">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <nav class="bg-black bg-opacity-10 py-3">
+            <div class="container mx-auto px-5">
+                <ul class="flex justify-center gap-8 list-none hidden md:flex" id="mainMenu">
+                    <li><a href="index.html" class="text-white no-underline font-medium hover:text-accent transition-all relative nav-link">Home</a></li>
+                    <li><a href="about.html" class="text-white no-underline font-medium hover:text-accent transition-all relative nav-link">About</a></li>
+                    <li><a href="programs.html" class="text-white no-underline font-medium hover:text-accent transition-all relative nav-link">Programs</a></li>
+                    <li><a href="blog.html" class="text-white no-underline font-medium hover:text-accent transition-all relative nav-link">Blog</a></li>
+                    <li><a href="gallery.html" class="text-white no-underline font-medium hover:text-accent transition-all relative nav-link active">Gallery</a></li>
+                    <li><a href="contact.html" class="text-white no-underline font-medium hover:text-accent transition-all relative nav-link">Contact</a></li>
+                    <li><a href="dashboard.html" class="text-white no-underline font-medium hover:text-accent transition-all relative nav-link">Dashboard</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Page Header -->
+    <section class="relative bg-cover bg-center text-white py-40 text-center" style="background-image: linear-gradient(rgba(26, 95, 63, 0.8), rgba(26, 95, 63, 0.8)), url('https://picsum.photos/seed/page-header/1920/400.jpg');">
+        <div class="container mx-auto px-5">
+            <h1 class="text-5xl mb-4" data-en="Gallery" data-ar="معرض الصور">Gallery</h1>
+            <p class="text-xl max-w-3xl mx-auto" data-en="A glimpse into our classes, events, and student activities" data-ar="لمحة عن فصولنا وفعالياتنا وأنشطة الطلاب">A glimpse into our classes, events, and student activities</p>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="py-20 bg-gray-50">
+        <div class="container mx-auto px-5">
+            <div class="flex justify-center gap-4 mb-10 flex-wrap">
+                <button class="filter-btn px-6 py-2 bg-white border-2 border-primary text-primary rounded-full font-medium hover:bg-primary hover:text-white transition-all active" data-filter="all" data-en="All" data-ar="الكل">All</button>
+                <button class="filter-btn px-6 py-2 bg-white border-2 border-primary text-primary rounded-full font-medium hover:bg-primary hover:text-white transition-all" data-filter="classes" data-en="Classes" data-ar="الفصول">Classes</button>
+                <button class="filter-btn px-6 py-2 bg-white border-2 border-primary text-primary rounded-full font-medium hover:bg-primary hover:text-white transition-all" data-filter="events" data-en="Events" data-ar="الفعاليات">Events</button>
+                <button class="filter-btn px-6 py-2 bg-white border-2 border-primary text-primary rounded-full font-medium hover:bg-primary hover:text-white transition-all" data-filter="activities" data-en="Activities" data-ar="الأنشطة">Activities</button>
+                <button class="filter-btn px-6 py-2 bg-white border-2 border-primary text-primary rounded-full font-medium hover:bg-primary hover:text-white transition-all" data-filter="graduation" data-en="Graduation" data-ar="التخرج">Graduation</button>
+            </div>
+            
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+                <div class="gallery-item relative overflow-hidden rounded-xl cursor-pointer group" data-category="classes">
+                    <img src="https://picsum.photos/seed/quran-class1/400/400.jpg" alt="Quran Class" class="w-full h-64 object-cover group-hover:scale-110 transition-all duration-300">
+                    <div class="absolute inset-0 bg-primary bg-opacity-70 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-300">
+                        <i class="fas fa-search-plus text-white text-3xl"></i>
+                    </div>
+                </div>
+                <div class="gallery-item relative overflow-hidden rounded-xl cursor-pointer group" data-category="classes">
+                    <img src="https://picsum.photos/seed/quran-class2/400/400.jpg" alt="Quran Class" class="w-full h-64 object-cover group-hover:scale-110 transition-all duration-300">
+                    <div class="absolute inset-0 bg-primary bg-opacity-70 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-300">
+                        <i class="fas fa-search-plus text-white text-3xl"></i>
+                    </div>
+                </div>
+                <div class="gallery-item relative overflow-hidden rounded-xl cursor-pointer group" data-category="events">
+                    <img src="https://picsum.photos/seed/islamic-event1/400/400.jpg" alt="Islamic Event" class="w-full h-64 object-cover group-hover:scale-110 transition-all duration-300">
+                    <div class="absolute inset-0 bg-primary bg-opacity-70 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-300">
+                        <i class="fas fa-search-plus text-white text-3xl"></i>
+                    </div>
+                </div>
+                <div class="gallery-item relative overflow-hidden rounded-xl cursor-pointer group" data-category="events">
+                    <img src="https://picsum.photos/seed/islamic-event2/400/400.jpg" alt="Islamic Event" class="w-full h-64 object-cover group-hover:scale-110 transition-all duration-300">
+                    <div class="absolute inset-0 bg-primary bg-opacity-70 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-300">
+                        <i class="fas fa-search-plus text-white text-3xl"></i>
+                    </div>
+                </div>
+                <div class="gallery-item relative overflow-hidden rounded-xl cursor-pointer group" data-category="activities">
+                    <img src="https://picsum.photos/seed/student-activity1/400/400.jpg" alt="Student Activity" class="w-full h-64 object-cover group-hover:scale-110 transition-all duration-300">
+                    <div class="absolute inset-0 bg-primary bg-opacity-70 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-300">
+                        <i class="fas fa-search-plus text-white text-3xl"></i>
+                    </div>
+                </div>
+                <div class="gallery-item relative overflow-hidden rounded-xl cursor-pointer group" data-category="activities">
+                    <img src="https://picsum.photos/seed/student-activity2/400/400.jpg" alt="Student Activity" class="w-full h-64 object-cover group-hover:scale-110 transition-all duration-300">
+                    <div class="absolute inset-0 bg-primary bg-opacity-70 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-300">
+                        <i class="fas fa-search-plus text-white text-3xl"></i>
+                    </div>
+                </div>
+                <div class="gallery-item relative overflow-hidden rounded-xl cursor-pointer group" data-category="classes">
+                    <img src="https://picsum.photos/seed/arabic-class/400/400.jpg" alt="Arabic Class" class="w-full h-64 object-cover group-hover:scale-110 transition-all duration-300">
+                    <div class="absolute inset-0 bg-primary bg-opacity-70 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-300">
+                        <i class="fas fa-search-plus text-white text-3xl"></i>
+                    </div>
+                </div>
+                <div class="gallery-item relative overflow-hidden rounded-xl cursor-pointer group" data-category="graduation">
+                    <img src="https://picsum.photos/seed/graduation1/400/400.jpg" alt="Graduation Ceremony" class="w-full h-64 object-cover group-hover:scale-110 transition-all duration-300">
+                    <div class="absolute inset-0 bg-primary bg-opacity-70 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-300">
+                        <i class="fas fa-search-plus text-white text-3xl"></i>
+                    </div>
+                </div>
+                <div class="gallery-item relative overflow-hidden rounded-xl cursor-pointer group" data-category="events">
+                    <img src="https://picsum.photos/seed/ramadan-event/400/400.jpg" alt="Ramadan Event" class="w-full h-64 object-cover group-hover:scale-110 transition-all duration-300">
+                    <div class="absolute inset-0 bg-primary bg-opacity-70 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-300">
+                        <i class="fas fa-search-plus text-white text-3xl"></i>
+                    </div>
+                </div>
+                <div class="gallery-item relative overflow-hidden rounded-xl cursor-pointer group" data-category="activities">
+                    <img src="https://picsum.photos/seed/field-trip/400/400.jpg" alt="Field Trip" class="w-full h-64 object-cover group-hover:scale-110 transition-all duration-300">
+                    <div class="absolute inset-0 bg-primary bg-opacity-70 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-300">
+                        <i class="fas fa-search-plus text-white text-3xl"></i>
+                    </div>
+                </div>
+                <div class="gallery-item relative overflow-hidden rounded-xl cursor-pointer group" data-category="graduation">
+                    <img src="https://picsum.photos/seed/graduation2/400/400.jpg" alt="Graduation Ceremony" class="w-full h-64 object-cover group-hover:scale-110 transition-all duration-300">
+                    <div class="absolute inset-0 bg-primary bg-opacity-70 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-300">
+                        <i class="fas fa-search-plus text-white text-3xl"></i>
+                    </div>
+                </div>
+                <div class="gallery-item relative overflow-hidden rounded-xl cursor-pointer group" data-category="classes">
+                    <img src="https://picsum.photos/seed/islamic-studies/400/400.jpg" alt="Islamic Studies Class" class="w-full h-64 object-cover group-hover:scale-110 transition-all duration-300">
+                    <div class="absolute inset-0 bg-primary bg-opacity-70 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-all duration-300">
+                        <i class="fas fa-search-plus text-white text-3xl"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Gallery Section -->
+    <section class="py-20">
+        <div class="container mx-auto px-5">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl text-primary mb-4" data-en="Video Gallery" data-ar="معرض الفيديو">Video Gallery</h2>
+                <p class="text-lg max-w-3xl mx-auto" data-en="Watch our videos of classes, events, and student achievements" data-ar="شاهد مقاطع الفيديو الخاصة بفصولنا وفعالياتنا وإنجازات الطلاب">Watch our videos of classes, events, and student achievements</p>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white rounded-xl overflow-hidden shadow-md hover:shadow-2xl transform hover:-translate-y-2 transition-all">
+                    <div class="relative h-48 overflow-hidden group">
+                        <img src="https://picsum.photos/seed/video1/400/225.jpg" alt="Video Thumbnail" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center">
+                            <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center text-white text-2xl cursor-pointer hover:bg-accent transition-all group-hover:scale-110">
+                                <i class="fas fa-play ml-1"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl mb-2 text-primary" data-en="Quran Recitation Competition 2023" data-ar="مسابقة تلاوة القرآن 2023">Quran Recitation Competition 2023</h3>
+                        <p class="text-gray-600" data-en="Highlights from our annual Quran recitation competition" data-ar="أبرز moments من مسابقة تلاوة القرآن السنوية">Highlights from our annual Quran recitation competition</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-xl overflow-hidden shadow-md hover:shadow-2xl transform hover:-translate-y-2 transition-all">
+                    <div class="relative h-48 overflow-hidden group">
+                        <img src="https://picsum.photos/seed/video2/400/225.jpg" alt="Video Thumbnail" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center">
+                            <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center text-white text-2xl cursor-pointer hover:bg-accent transition-all group-hover:scale-110">
+                                <i class="fas fa-play ml-1"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl mb-2 text-primary" data-en="Student Testimonials" data-ar="شهادات الطلاب">Student Testimonials</h3>
+                        <p class="text-gray-600" data-en="Hear from our students about their experience" data-ar="استمع إلى طلابنا عن تجربتهم">Hear from our students about their experience</p>
+                    </div>
+                </div>
+                <div class="bg-white rounded-xl overflow-hidden shadow-md hover:shadow-2xl transform hover:-translate-y-2 transition-all">
+                    <div class="relative h-48 overflow-hidden group">
+                        <img src="https://picsum.photos/seed/video3/400/225.jpg" alt="Video Thumbnail" class="w-full h-full object-cover">
+                        <div class="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center">
+                            <div class="w-16 h-16 bg-primary rounded-full flex items-center justify-center text-white text-2xl cursor-pointer hover:bg-accent transition-all group-hover:scale-110">
+                                <i class="fas fa-play ml-1"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-6">
+                        <h3 class="text-xl mb-2 text-primary" data-en="Ramadan Iftar 2023" data-ar="إفطار رمضان 2023">Ramadan Iftar 2023</h3>
+                        <p class="text-gray-600" data-en="Community iftar event during Ramadan" data-ar="حدث إفطار المجتمع خلال رمضان">Community iftar event during Ramadan</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-5">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <h3 class="text-xl mb-4 text-accent" data-en="Al-Hidaya Institute" data-ar="معهد الهداية">Al-Hidaya Institute</h3>
+                    <p class="mb-4" data-en="Empowering minds and hearts through Quranic education and Islamic teachings." data-ar="تمكين العقول والقلوب من خلال التعليم القرآني والتعاليم الإسلامية.">Empowering minds and hearts through Quranic education and Islamic teachings.</p>
+                    <div class="flex gap-4">
+                        <a href="#" class="hover:text-accent transition-all"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="hover:text-accent transition-all"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="hover:text-accent transition-all"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="hover:text-accent transition-all"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-xl mb-4 text-accent" data-en="Quick Links" data-ar="روابط سريعة">Quick Links</h3>
+                    <ul class="list-none">
+                        <li class="mb-2"><a href="index.html" class="text-gray-300 no-underline hover:text-accent transition-all" data-en="Home" data-ar="الرئيسية">Home</a></li>
+                        <li class="mb-2"><a href="about.html" class="text-gray-300 no-underline hover:text-accent transition-all" data-en="About Us" data-ar="من نحن">About Us</a></li>
+                        <li class="mb-2"><a href="programs.html" class="text-gray-300 no-underline hover:text-accent transition-all" data-en="Programs" data-ar="البرامج">Programs</a></li>
+                        <li class="mb-2"><a href="blog.html" class="text-gray-300 no-underline hover:text-accent transition-all" data-en="Blog" data-ar="المدونة">Blog</a></li>
+                        <li class="mb-2"><a href="contact.html" class="text-gray-300 no-underline hover:text-accent transition-all" data-en="Contact" data-ar="اتصل بنا">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl mb-4 text-accent" data-en="Programs" data-ar="البرامج">Programs</h3>
+                    <ul class="list-none">
+                        <li class="mb-2"><a href="programs.html" class="text-gray-300 no-underline hover:text-accent transition-all" data-en="Quran Memorization" data-ar="حفظ القرآن">Quran Memorization</a></li>
+                        <li class="mb-2"><a href="programs.html" class="text-gray-300 no-underline hover:text-accent transition-all" data-en="Ten Modes of Recitation" data-ar="القراءات العشر">Ten Modes of Recitation</a></li>
+                        <li class="mb-2"><a href="programs.html" class="text-gray-300 no-underline hover:text-accent transition-all" data-en="Islamic Studies" data-ar="الدراسات الإسلامية">Islamic Studies</a></li>
+                        <li class="mb-2"><a href="programs.html" class="text-gray-300 no-underline hover:text-accent transition-all" data-en="Weekend Classes" data-ar="فصول عطلة نهاية الأسبوع">Weekend Classes</a></li>
+                        <li class="mb-2"><a href="programs.html" class="text-gray-300 no-underline hover:text-accent transition-all" data-en="Online Courses" data-ar="دورات عبر الإنترنت">Online Courses</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-xl mb-4 text-accent" data-en="Newsletter" data-ar="النشرة الإخبارية">Newsletter</h3>
+                    <p class="mb-4" data-en="Subscribe to our newsletter for updates and news." data-ar="اشترك في نشرتنا الإخبارية للحصول على التحديثات والأخبار.">Subscribe to our newsletter for updates and news.</p>
+                    <form id="newsletterForm" class="flex flex-col gap-2">
+                        <input type="email" placeholder="Your Email" class="px-4 py-2 rounded-lg text-gray-800" required>
+                        <button type="submit" class="px-6 py-2 bg-accent text-primary rounded-full font-semibold hover:bg-white transition-all" data-en="Subscribe" data-ar="اشترك">Subscribe</button>
+                    </form>
+                </div>
+            </div>
+            <div class="text-center pt-8 border-t border-gray-700 text-sm">
+                <p data-en="&copy; 2023 Al-Hidaya Islamic Institute. All Rights Reserved." data-ar="&copy; 2023 معهد الهداية الإسلامي. جميع الحقوق محفوظة.">&copy; 2023 Al-Hidaya Islamic Institute. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
