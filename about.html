@@ -3,100 +3,127 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>About Us - Al-Hidaya Islamic Institute</title>
+    <title>About Us - Al-Furqan Islamic Institute</title>
+    <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="styles.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#1a5f3f',
+                        secondary: '#3498db',
+                        accent: '#e8c872',
+                        success: '#2ecc71',
+                        warning: '#f39c12',
+                        danger: '#e74c3c'
+                    },
+                    fontFamily: {
+                        'arabic': ['Amiri', 'serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .font-arabic { font-family: 'Amiri', serif; }
+        .transition-all { transition: all 0.3s ease; }
+    </style>
 </head>
-<body>
+<body class="font-sans text-gray-800 bg-white overflow-x-hidden">
     <!-- Header -->
-    <header>
-        <div class="header-top">
-            <div class="container">
-                <div class="contact-info">
-                    <span><i class="fas fa-phone"></i> +123 456 7890</span>
-                    <span><i class="fas fa-envelope"></i> info@alhidaya.edu</span>
-                </div>
-                <div class="social-links">
-                    <a href="#"><i class="fab fa-facebook"></i></a>
-                    <a href="#"><i class="fab fa-twitter"></i></a>
-                    <a href="#"><i class="fab fa-instagram"></i></a>
-                    <a href="#"><i class="fab fa-youtube"></i></a>
+    <header class="bg-primary text-white sticky top-0 z-50 shadow-lg">
+        <div class="bg-black bg-opacity-10 py-2">
+            <div class="container mx-auto px-5">
+                <div class="flex justify-between items-center text-sm">
+                    <div class="flex gap-4">
+                        <span><i class="fas fa-phone"></i> +123 456 7890</span>
+                        <span><i class="fas fa-envelope"></i> info@alfurqan.edu</span>
+                    </div>
+                    <div class="flex gap-4">
+                        <a href="#" class="hover:text-accent transition-all"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="hover:text-accent transition-all"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="hover:text-accent transition-all"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="hover:text-accent transition-all"><i class="fab fa-youtube"></i></a>
+                    </div>
                 </div>
             </div>
         </div>
-        <div class="header-main">
-            <div class="container">
-                <a href="index.html" class="logo">
-                    <i class="fas fa-book-quran"></i>
-                    <span class="logo-text">Al-Hidaya Institute</span>
-                </a>
-                <button class="language-toggle" id="languageToggle">العربية</button>
-                <button class="mobile-menu-toggle" id="mobileMenuToggle">
-                    <i class="fas fa-bars"></i>
-                </button>
+        <div class="py-4">
+            <div class="container mx-auto px-5">
+                <div class="flex justify-between items-center">
+                    <a href="index.html" class="flex items-center text-2xl font-bold text-white no-underline">
+                        <i class="fas fa-book-quran text-accent text-3xl mr-3"></i>
+                        <span class="logo-text">Al-Furqan Institute</span>
+                    </a>
+                    <button class="language-toggle bg-transparent border border-white text-white px-4 py-2 rounded-full cursor-pointer hover:bg-white hover:text-primary transition-all font-medium" id="languageToggle">العربية</button>
+                    <button class="mobile-menu-toggle bg-none border-none text-white text-2xl cursor-pointer md:hidden" id="mobileMenuToggle">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
             </div>
         </div>
-        <nav>
-            <div class="container">
-                <ul id="mainMenu">
-                    <li><a href="index.html" class="nav-link">Home</a></li>
-                    <li><a href="about.html" class="nav-link active">About</a></li>
-                    <li><a href="programs.html" class="nav-link">Programs</a></li>
-                    <li><a href="blog.html" class="nav-link">Blog</a></li>
-                    <li><a href="gallery.html" class="nav-link">Gallery</a></li>
-                    <li><a href="contact.html" class="nav-link">Contact</a></li>
-                    <li><a href="dashboard.html" class="nav-link">Dashboard</a></li>
+        <nav class="bg-black bg-opacity-10 py-3">
+            <div class="container mx-auto px-5">
+                <ul class="flex justify-center gap-8 list-none hidden md:flex" id="mainMenu">
+                    <li><a href="index.html" class="text-white no-underline font-medium hover:text-accent transition-all relative nav-link">Home</a></li>
+                    <li><a href="about.html" class="text-white no-underline font-medium hover:text-accent transition-all relative nav-link active">About</a></li>
+                    <li><a href="programs.html" class="text-white no-underline font-medium hover:text-accent transition-all relative nav-link">Programs</a></li>
+                    <li><a href="blog.html" class="text-white no-underline font-medium hover:text-accent transition-all relative nav-link">Blog</a></li>
+                    <li><a href="gallery.html" class="text-white no-underline font-medium hover:text-accent transition-all relative nav-link">Gallery</a></li>
+                    <li><a href="contact.html" class="text-white no-underline font-medium hover:text-accent transition-all relative nav-link">Contact</a></li>
+                    <li><a href="dashboard.html" class="text-white no-underline font-medium hover:text-accent transition-all relative nav-link">Dashboard</a></li>
                 </ul>
             </div>
         </nav>
     </header>
 
     <!-- Page Header -->
-    <section class="page-header">
-        <div class="container">
-            <h1 data-en="About Al-Hidaya Institute" data-ar="حول معهد الهداية">About Al-Hidaya Institute</h1>
-            <p data-en="Learn about our mission, vision, and commitment to Islamic education" data-ar="تعرف على مهمتنا ورؤيتنا والتزامنا بالتعليم الإسلامي">Learn about our mission, vision, and commitment to Islamic education</p>
+    <section class="relative bg-cover bg-center text-white py-40 text-center" style="background-image: linear-gradient(rgba(26, 95, 63, 0.8), rgba(26, 95, 63, 0.8)), url('https://picsum.photos/seed/page-header/1920/400.jpg');">
+        <div class="container mx-auto px-5">
+            <h1 class="text-5xl mb-4" data-en="About Al-Furqan Institute" data-ar="حول معهد الفرقان">About Al-Furqan Institute</h1>
+            <p class="text-xl max-w-3xl mx-auto" data-en="Learn about our mission, vision, and commitment to Islamic education" data-ar="تعرف على مهمتنا ورؤيتنا والتزامنا بالتعليم الإسلامي">Learn about our mission, vision, and commitment to Islamic education</p>
         </div>
     </section>
 
     <!-- About Content -->
-    <section class="about">
-        <div class="container">
-            <div class="about-content">
-                <div class="about-text">
-                    <h2 data-en="Our Story" data-ar="قصتنا">Our Story</h2>
-                    <p data-en="Al-Hidaya Islamic Institute was established in 2010 with a vision to provide quality Islamic education to Muslims of all ages. Our mission is to nurture a deep connection with the Quran and Islamic teachings while fostering an environment of learning and spiritual growth." data-ar="تأسس معهد الهداية الإسلامي في عام 2010 برؤية لتقديم تعليم إسلامي عالي الجودة للمسلمين من جميع الأعمار. مهمتنا هي تنمية علاقة عميقة بالقرآن والتعاليم الإسلامية مع تعزيز بيئة التعلم والنمو الروحي.">Al-Hidaya Islamic Institute was established in 2010 with a vision to provide quality Islamic education to Muslims of all ages. Our mission is to nurture a deep connection with the Quran and Islamic teachings while fostering an environment of learning and spiritual growth.</p>
-                    <p data-en="With experienced teachers and a comprehensive curriculum, we offer programs that cater to different learning needs and age groups. Our approach combines traditional Islamic teachings with modern educational methods to ensure effective learning outcomes." data-ar="مع المعلمين ذوي الخبرة والمنهج الشامل، نقدم برامج تلبي احتياجات التعلم المختلفة ومجموعات العمر. نهجنا يجمع بين التعاليم الإسلامية التقليدية مع الأساليب التعليمية الحديثة لضمان نتائج تعليمية فعالة.">With experienced teachers and a comprehensive curriculum, we offer programs that cater to different learning needs and age groups. Our approach combines traditional Islamic teachings with modern educational methods to ensure effective learning outcomes.</p>
-                    <blockquote class="arabic-font" style="font-size: 20px; color: var(--primary-color); margin: 20px 0; padding-left: 20px; border-left: 3px solid var(--accent-color);">
+    <section class="py-20">
+        <div class="container mx-auto px-5">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+                <div>
+                    <h2 class="text-4xl text-primary mb-6" data-en="Our Story" data-ar="قصتنا">Our Story</h2>
+                    <p class="mb-4" data-en="Al-Furqan Islamic Institute was established in 2010 with a vision to provide quality Islamic education to Muslims of all ages. Our mission is to nurture a deep connection with the Quran and Islamic teachings while fostering an environment of learning and spiritual growth." data-ar="تأسس معهد الفرقان الإسلامي في عام 2010 برؤية لتقديم تعليم إسلامي عالي الجودة للمسلمين من جميع الأعمار. مهمتنا هي تنمية علاقة عميقة بالقرآن والتعاليم الإسلامية مع تعزيز بيئة التعلم والنمو الروحي.">Al-Furqan Islamic Institute was established in 2010 with a vision to provide quality Islamic education to Muslims of all ages. Our mission is to nurture a deep connection with the Quran and Islamic teachings while fostering an environment of learning and spiritual growth.</p>
+                    <p class="mb-6" data-en="With experienced teachers and a comprehensive curriculum, we offer programs that cater to different learning needs and age groups. Our approach combines traditional Islamic teachings with modern educational methods to ensure effective learning outcomes." data-ar="مع المعلمين ذوي الخبرة والمنهج الشامل، نقدم برامج تلبي احتياجات التعلم المختلفة ومجموعات العمر. نهجنا يجمع بين التعاليم الإسلامية التقليدية مع الأساليب التعليمية الحديثة لضمان نتائج تعليمية فعالة.">With experienced teachers and a comprehensive curriculum, we offer programs that cater to different learning needs and age groups. Our approach combines traditional Islamic teachings with modern educational methods to ensure effective learning outcomes.</p>
+                    <blockquote class="font-arabic text-xl text-primary my-6 pl-5 border-l-4 border-accent">
                         "خَيْرُكُمْ مَنْ تَعَلَّمَ الْقُرْآنَ وَعَلَّمَهُ"
-                        <p style="font-size: 14px; margin-top: 5px; color: #666;">"The best among you are those who learn the Quran and teach it" - Prophet Muhammad (PBUH)</p>
+                        <p class="text-sm mt-2 text-gray-600">"The best among you are those who learn the Quran and teach it" - Prophet Muhammad (PBUH)</p>
                     </blockquote>
                 </div>
-                <div class="about-image">
-                    <img src="https://picsum.photos/seed/institute-building/600/400.jpg" alt="Al-Hidaya Institute Building">
+                <div class="rounded-xl overflow-hidden shadow-xl">
+                    <img src="https://picsum.photos/seed/institute-building/600/400.jpg" alt="Al-Furqan Institute Building" class="w-full h-auto">
                 </div>
             </div>
         </div>
     </section>
 
     <!-- Mission & Vision -->
-    <section class="mission-vision">
-        <div class="container">
-            <div class="mission-vision-grid">
-                <div class="mission-vision-card">
-                    <i class="fas fa-bullseye"></i>
-                    <h3 data-en="Our Mission" data-ar="مهمتنا">Our Mission</h3>
+    <section class="py-20 bg-gray-50">
+        <div class="container mx-auto px-5">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-xl text-center shadow-md hover:shadow-xl transform hover:-translate-y-2 transition-all">
+                    <i class="fas fa-bullseye text-5xl text-primary mb-4"></i>
+                    <h3 class="text-2xl mb-4 text-primary" data-en="Our Mission" data-ar="مهمتنا">Our Mission</h3>
                     <p data-en="To provide comprehensive Islamic education that empowers individuals to understand, practice, and share the teachings of Islam in the modern world." data-ar="تقديم تعليم إسلامي شامل يمكّن الأفراد من فهم وممارسة ومشاركة تعاليم الإسلام في العالم الحديث.">To provide comprehensive Islamic education that empowers individuals to understand, practice, and share the teachings of Islam in the modern world.</p>
                 </div>
-                <div class="mission-vision-card">
-                    <i class="fas fa-eye"></i>
-                    <h3 data-en="Our Vision" data-ar="رؤيتنا">Our Vision</h3>
+                <div class="bg-white p-8 rounded-xl text-center shadow-md hover:shadow-xl transform hover:-translate-y-2 transition-all">
+                    <i class="fas fa-eye text-5xl text-primary mb-4"></i>
+                    <h3 class="text-2xl mb-4 text-primary" data-en="Our Vision" data-ar="رؤيتنا">Our Vision</h3>
                     <p data-en="To be a leading Islamic educational institution recognized for excellence in Quranic education and Islamic studies, nurturing generations of knowledgeable and practicing Muslims." data-ar="أن نكون مؤسسة تعليمية إسلامية رائدة معروفة بالتميز في التعليم القرآني والدراسات الإسلامية، وتنمية أجيال من المسلمين العلماء والممارسين.">To be a leading Islamic educational institution recognized for excellence in Quranic education and Islamic studies, nurturing generations of knowledgeable and practicing Muslims.</p>
                 </div>
-                <div class="mission-vision-card">
-                    <i class="fas fa-heart"></i>
-                    <h3 data-en="Our Values" data-ar="قيمنا">Our Values</h3>
+                <div class="bg-white p-8 rounded-xl text-center shadow-md hover:shadow-xl transform hover:-translate-y-2 transition-all">
+                    <i class="fas fa-heart text-5xl text-primary mb-4"></i>
+                    <h3 class="text-2xl mb-4 text-primary" data-en="Our Values" data-ar="قيمنا">Our Values</h3>
                     <p data-en="Excellence, Integrity, Compassion, and Community. We strive to uphold these values in all aspects of our educational programs and institutional operations." data-ar="التميز، النزاهة، الرحمة، والمجتمع. نسعى إلى التمسك بهذه القيم في جميع جوانب برامجنا التعليمية والعمليات المؤسسية.">Excellence, Integrity, Compassion, and Community. We strive to uphold these values in all aspects of our educational programs and institutional operations.</p>
                 </div>
             </div>
@@ -104,84 +131,90 @@
     </section>
 
     <!-- Team Section -->
-    <section class="team">
-        <div class="container">
-            <div class="section-title">
-                <h2 data-en="Our Team" data-ar="فريقنا">Our Team</h2>
-                <p data-en="Meet our dedicated teachers and staff committed to your Islamic education" data-ar="التق بمعلمينا وموظفينا المكرسين لتعليمك الإسلامي">Meet our dedicated teachers and staff committed to your Islamic education</p>
+    <section class="py-20">
+        <div class="container mx-auto px-5">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl text-primary mb-4" data-en="Our Team" data-ar="فريقنا">Our Team</h2>
+                <p class="text-lg max-w-3xl mx-auto" data-en="Meet our dedicated teachers and staff committed to your Islamic education" data-ar="التق بمعلمينا وموظفينا المكرسين لتعليمك الإسلامي">Meet our dedicated teachers and staff committed to your Islamic education</p>
             </div>
-            <div class="team-grid">
-                <div class="team-member">
-                    <img src="https://picsum.photos/seed/teacher1/300/300.jpg" alt="Team Member">
-                    <h4 data-en="Sheikh Abdullah Al-Mansouri" data-ar="الشيخ عبدالله المنصوري">Sheikh Abdullah Al-Mansouri</h4>
-                    <p data-en="Director & Senior Quran Teacher" data-ar="المدير ومعلم القرآن الأول">Director & Senior Quran Teacher</p>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transform hover:-translate-y-2 transition-all text-center">
+                    <img src="https://picsum.photos/seed/teacher1/300/300.jpg" alt="Team Member" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h4 class="text-xl text-primary mb-2" data-en="Sheikh Abdullah Al-Mansouri" data-ar="الشيخ عبدالله المنصوري">Sheikh Abdullah Al-Mansouri</h4>
+                        <p data-en="Director & Senior Quran Teacher" data-ar="المدير ومعلم القرآن الأول">Director & Senior Quran Teacher</p>
+                    </div>
                 </div>
-                <div class="team-member">
-                    <img src="https://picsum.photos/seed/teacher2/300/300.jpg" alt="Team Member">
-                    <h4 data-en="Ustadha Fatima Mahmoud" data-ar="أستاذة فاطمة محمود">Ustadha Fatima Mahmoud</h4>
-                    <p data-en="Head of Islamic Studies" data-ar="رئيسة قسم الدراسات الإسلامية">Head of Islamic Studies</p>
+                <div class="bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transform hover:-translate-y-2 transition-all text-center">
+                    <img src="https://picsum.photos/seed/teacher2/300/300.jpg" alt="Team Member" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h4 class="text-xl text-primary mb-2" data-en="Ustadha Fatima Mahmoud" data-ar="أستاذة فاطمة محمود">Ustadha Fatima Mahmoud</h4>
+                        <p data-en="Head of Islamic Studies" data-ar="رئيسة قسم الدراسات الإسلامية">Head of Islamic Studies</p>
+                    </div>
                 </div>
-                <div class="team-member">
-                    <img src="https://picsum.photos/seed/teacher3/300/300.jpg" alt="Team Member">
-                    <h4 data-en="Sheikh Omar Hassan" data-ar="الشيخ عمر حسن">Sheikh Omar Hassan</h4>
-                    <p data-en="Quran Recitation Expert" data-ar="خبير في تلاوة القرآن">Quran Recitation Expert</p>
+                <div class="bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transform hover:-translate-y-2 transition-all text-center">
+                    <img src="https://picsum.photos/seed/teacher3/300/300.jpg" alt="Team Member" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h4 class="text-xl text-primary mb-2" data-en="Sheikh Omar Hassan" data-ar="الشيخ عمر حسن">Sheikh Omar Hassan</h4>
+                        <p data-en="Quran Recitation Expert" data-ar="خبير في تلاوة القرآن">Quran Recitation Expert</p>
+                    </div>
                 </div>
-                <div class="team-member">
-                    <img src="https://picsum.photos/seed/teacher4/300/300.jpg" alt="Team Member">
-                    <h4 data-en="Ustadha Aisha Khalid" data-ar="أستاذة عائشة خالد">Ustadha Aisha Khalid</h4>
-                    <p data-en="Arabic Language Instructor" data-ar="مدربة اللغة العربية">Arabic Language Instructor</p>
+                <div class="bg-white rounded-xl overflow-hidden shadow-md hover:shadow-xl transform hover:-translate-y-2 transition-all text-center">
+                    <img src="https://picsum.photos/seed/teacher4/300/300.jpg" alt="Team Member" class="w-full h-64 object-cover">
+                    <div class="p-6">
+                        <h4 class="text-xl text-primary mb-2" data-en="Ustadha Aisha Khalid" data-ar="أستاذة عائشة خالد">Ustadha Aisha Khalid</h4>
+                        <p data-en="Arabic Language Instructor" data-ar="مدربة اللغة العربية">Arabic Language Instructor</p>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
     <!-- Footer -->
-    <footer>
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-widget">
-                    <h3 data-en="Al-Hidaya Institute" data-ar="معهد الهداية">Al-Hidaya Institute</h3>
-                    <p data-en="Empowering minds and hearts through Quranic education and Islamic teachings." data-ar="تمكين العقول والقلوب من خلال التعليم القرآني والتعاليم الإسلامية.">Empowering minds and hearts through Quranic education and Islamic teachings.</p>
-                    <div class="social-links">
-                        <a href="#"><i class="fab fa-facebook"></i></a>
-                        <a href="#"><i class="fab fa-twitter"></i></a>
-                        <a href="#"><i class="fab fa-instagram"></i></a>
-                        <a href="#"><i class="fab fa-youtube"></i></a>
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-5">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <h3 class="text-xl mb-4 text-accent" data-en="Al-Furqan Institute" data-ar="معهد الفرقان">Al-Furqan Institute</h3>
+                    <p class="mb-4" data-en="Empowering minds and hearts through Quranic education and Islamic teachings." data-ar="تمكين العقول والقلوب من خلال التعليم القرآني والتعاليم الإسلامية.">Empowering minds and hearts through Quranic education and Islamic teachings.</p>
+                    <div class="flex gap-4">
+                        <a href="#" class="hover:text-accent transition-all"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="hover:text-accent transition-all"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="hover:text-accent transition-all"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="hover:text-accent transition-all"><i class="fab fa-youtube"></i></a>
                     </div>
                 </div>
-                <div class="footer-widget">
-                    <h3 data-en="Quick Links" data-ar="روابط سريعة">Quick Links</h3>
-                    <ul>
-                        <li><a href="index.html" data-en="Home" data-ar="الرئيسية">Home</a></li>
-                        <li><a href="about.html" data-en="About Us" data-ar="من نحن">About Us</a></li>
-                        <li><a href="programs.html" data-en="Programs" data-ar="البرامج">Programs</a></li>
-                        <li><a href="blog.html" data-en="Blog" data-ar="المدونة">Blog</a></li>
-                        <li><a href="contact.html" data-en="Contact" data-ar="اتصل بنا">Contact</a></li>
+                <div>
+                    <h3 class="text-xl mb-4 text-accent" data-en="Quick Links" data-ar="روابط سريعة">Quick Links</h3>
+                    <ul class="list-none">
+                        <li class="mb-2"><a href="index.html" class="text-gray-300 no-underline hover:text-accent transition-all" data-en="Home" data-ar="الرئيسية">Home</a></li>
+                        <li class="mb-2"><a href="about.html" class="text-gray-300 no-underline hover:text-accent transition-all" data-en="About Us" data-ar="من نحن">About Us</a></li>
+                        <li class="mb-2"><a href="programs.html" class="text-gray-300 no-underline hover:text-accent transition-all" data-en="Programs" data-ar="البرامج">Programs</a></li>
+                        <li class="mb-2"><a href="blog.html" class="text-gray-300 no-underline hover:text-accent transition-all" data-en="Blog" data-ar="المدونة">Blog</a></li>
+                        <li class="mb-2"><a href="contact.html" class="text-gray-300 no-underline hover:text-accent transition-all" data-en="Contact" data-ar="اتصل بنا">Contact</a></li>
                     </ul>
                 </div>
-                <div class="footer-widget">
-                    <h3 data-en="Programs" data-ar="البرامج">Programs</h3>
-                    <ul>
-                        <li><a href="programs.html" data-en="Quran Memorization" data-ar="حفظ القرآن">Quran Memorization</a></li>
-                        <li><a href="programs.html" data-en="Ten Modes of Recitation" data-ar="القراءات العشر">Ten Modes of Recitation</a></li>
-                        <li><a href="programs.html" data-en="Islamic Studies" data-ar="الدراسات الإسلامية">Islamic Studies</a></li>
-                        <li><a href="programs.html" data-en="Weekend Classes" data-ar="فصول عطلة نهاية الأسبوع">Weekend Classes</a></li>
-                        <li><a href="programs.html" data-en="Online Courses" data-ar="دورات عبر الإنترنت">Online Courses</a></li>
+                <div>
+                    <h3 class="text-xl mb-4 text-accent" data-en="Programs" data-ar="البرامج">Programs</h3>
+                    <ul class="list-none">
+                        <li class="mb-2"><a href="programs.html" class="text-gray-300 no-underline hover:text-accent transition-all" data-en="Quran Memorization" data-ar="حفظ القرآن">Quran Memorization</a></li>
+                        <li class="mb-2"><a href="programs.html" class="text-gray-300 no-underline hover:text-accent transition-all" data-en="Ten Modes of Recitation" data-ar="القراءات العشر">Ten Modes of Recitation</a></li>
+                        <li class="mb-2"><a href="programs.html" class="text-gray-300 no-underline hover:text-accent transition-all" data-en="Islamic Studies" data-ar="الدراسات الإسلامية">Islamic Studies</a></li>
+                        <li class="mb-2"><a href="programs.html" class="text-gray-300 no-underline hover:text-accent transition-all" data-en="Weekend Classes" data-ar="فصول عطلة نهاية الأسبوع">Weekend Classes</a></li>
+                        <li class="mb-2"><a href="programs.html" class="text-gray-300 no-underline hover:text-accent transition-all" data-en="Online Courses" data-ar="دورات عبر الإنترنت">Online Courses</a></li>
                     </ul>
                 </div>
-                <div class="footer-widget">
-                    <h3 data-en="Newsletter" data-ar="النشرة الإخبارية">Newsletter</h3>
-                    <p data-en="Subscribe to our newsletter for updates and news." data-ar="اشترك في نشرتنا الإخبارية للحصول على التحديثات والأخبار.">Subscribe to our newsletter for updates and news.</p>
-                    <form id="newsletterForm">
-                        <div class="form-group">
-                            <input type="email" placeholder="Your Email" required>
-                        </div>
-                        <button type="submit" class="btn" data-en="Subscribe" data-ar="اشترك">Subscribe</button>
+                <div>
+                    <h3 class="text-xl mb-4 text-accent" data-en="Newsletter" data-ar="النشرة الإخبارية">Newsletter</h3>
+                    <p class="mb-4" data-en="Subscribe to our newsletter for updates and news." data-ar="اشترك في نشرتنا الإخبارية للحصول على التحديثات والأخبار.">Subscribe to our newsletter for updates and news.</p>
+                    <form id="newsletterForm" class="flex flex-col gap-2">
+                        <input type="email" placeholder="Your Email" class="px-4 py-2 rounded-lg text-gray-800" required>
+                        <button type="submit" class="px-6 py-2 bg-accent text-primary rounded-full font-semibold hover:bg-white transition-all" data-en="Subscribe" data-ar="اشترك">Subscribe</button>
                     </form>
                 </div>
             </div>
-            <div class="footer-bottom">
-                <p data-en="&copy; 2023 Al-Hidaya Islamic Institute. All Rights Reserved." data-ar="&copy; 2023 معهد الهداية الإسلامي. جميع الحقوق محفوظة.">&copy; 2023 Al-Hidaya Islamic Institute. All Rights Reserved.</p>
+            <div class="text-center pt-8 border-t border-gray-700 text-sm">
+                <p data-en="&copy; 2023 Al-Furqan Islamic Institute. All Rights Reserved." data-ar="&copy; 2023 معهد الفرقان الإسلامي. جميع الحقوق محفوظة.">&copy; 2023 Al-Furqan Islamic Institute. All Rights Reserved.</p>
             </div>
         </div>
     </footer>

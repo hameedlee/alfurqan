@@ -3,157 +3,183 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Programs - Al-Hidaya Islamic Institute</title>
+    <title>Programs - Al-Furqan Islamic Institute</title>
+    <script src="https://cdn.tailwindcss.com"></script>
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Amiri:wght@400;700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <link rel="stylesheet" href="styles.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#1a5f3f',
+                        secondary: '#3498db',
+                        accent: '#e8c872',
+                        success: '#2ecc71',
+                        warning: '#f39c12',
+                        danger: '#e74c3c'
+                    },
+                    fontFamily: {
+                        'arabic': ['Amiri', 'serif']
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .font-arabic { font-family: 'Amiri', serif; }
+        .transition-all { transition: all 0.3s ease; }
+    </style>
 </head>
-<body>
+<body class="font-sans text-gray-800 bg-white overflow-x-hidden">
     <!-- Header -->
-    <header>
-        <div class="header-top">
-            <div class="container">
-                <div class="contact-info">
-                    <span><i class="fas fa-phone"></i> +123 456 7890</span>
-                    <span><i class="fas fa-envelope"></i> info@alhidaya.edu</span>
-                </div>
-                <div class="social-links">
-                    <a href="#"><i class="fab fa-facebook"></i></a>
-                    <a href="#"><i class="fab fa-twitter"></i></a>
-                    <a href="#"><i class="fab fa-instagram"></i></a>
-                    <a href="#"><i class="fab fa-youtube"></i></a>
+    <header class="bg-primary text-white sticky top-0 z-50 shadow-lg">
+        <div class="bg-black bg-opacity-10 py-2">
+            <div class="container mx-auto px-5">
+                <div class="flex justify-between items-center text-sm">
+                    <div class="flex gap-4">
+                        <span><i class="fas fa-phone"></i> +123 456 7890</span>
+                        <span><i class="fas fa-envelope"></i> info@alfurqan.edu</span>
+                    </div>
+                    <div class="flex gap-4">
+                        <a href="#" class="hover:text-accent transition-all"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="hover:text-accent transition-all"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="hover:text-accent transition-all"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="hover:text-accent transition-all"><i class="fab fa-youtube"></i></a>
+                    </div>
                 </div>
             </div>
         </div>
-        <div class="header-main">
-            <div class="container">
-                <a href="index.html" class="logo">
-                    <i class="fas fa-book-quran"></i>
-                    <span class="logo-text">Al-Hidaya Institute</span>
-                </a>
-                <button class="language-toggle" id="languageToggle">العربية</button>
-                <button class="mobile-menu-toggle" id="mobileMenuToggle">
-                    <i class="fas fa-bars"></i>
-                </button>
+        <div class="py-4">
+            <div class="container mx-auto px-5">
+                <div class="flex justify-between items-center">
+                    <a href="index.html" class="flex items-center text-2xl font-bold text-white no-underline">
+                        <i class="fas fa-book-quran text-accent text-3xl mr-3"></i>
+                        <span class="logo-text">Al-Furqan Institute</span>
+                    </a>
+                    <button class="language-toggle bg-transparent border border-white text-white px-4 py-2 rounded-full cursor-pointer hover:bg-white hover:text-primary transition-all font-medium" id="languageToggle">العربية</button>
+                    <button class="mobile-menu-toggle bg-none border-none text-white text-2xl cursor-pointer md:hidden" id="mobileMenuToggle">
+                        <i class="fas fa-bars"></i>
+                    </button>
+                </div>
             </div>
         </div>
-        <nav>
-            <div class="container">
-                <ul id="mainMenu">
-                    <li><a href="index.html" class="nav-link">Home</a></li>
-                    <li><a href="about.html" class="nav-link">About</a></li>
-                    <li><a href="programs.html" class="nav-link active">Programs</a></li>
-                    <li><a href="blog.html" class="nav-link">Blog</a></li>
-                    <li><a href="gallery.html" class="nav-link">Gallery</a></li>
-                    <li><a href="contact.html" class="nav-link">Contact</a></li>
-                    <li><a href="dashboard.html" class="nav-link">Dashboard</a></li>
+        <nav class="bg-black bg-opacity-10 py-3">
+            <div class="container mx-auto px-5">
+                <ul class="flex justify-center gap-8 list-none hidden md:flex" id="mainMenu">
+                    <li><a href="index.html" class="text-white no-underline font-medium hover:text-accent transition-all relative nav-link">Home</a></li>
+                    <li><a href="about.html" class="text-white no-underline font-medium hover:text-accent transition-all relative nav-link">About</a></li>
+                    <li><a href="programs.html" class="text-white no-underline font-medium hover:text-accent transition-all relative nav-link active">Programs</a></li>
+                    <li><a href="blog.html" class="text-white no-underline font-medium hover:text-accent transition-all relative nav-link">Blog</a></li>
+                    <li><a href="gallery.html" class="text-white no-underline font-medium hover:text-accent transition-all relative nav-link">Gallery</a></li>
+                    <li><a href="contact.html" class="text-white no-underline font-medium hover:text-accent transition-all relative nav-link">Contact</a></li>
+                    <li><a href="dashboard.html" class="text-white no-underline font-medium hover:text-accent transition-all relative nav-link">Dashboard</a></li>
                 </ul>
             </div>
         </nav>
     </header>
 
     <!-- Page Header -->
-    <section class="page-header">
-        <div class="container">
-            <h1 data-en="Our Programs" data-ar="برامجنا">Our Programs</h1>
-            <p data-en="Comprehensive Islamic education programs for all ages and levels" data-ar="برامج تعليمية إسلامية شاملة لجميع الأعمار والمستويات">Comprehensive Islamic education programs for all ages and levels</p>
+    <section class="relative bg-cover bg-center text-white py-40 text-center" style="background-image: linear-gradient(rgba(26, 95, 63, 0.8), rgba(26, 95, 63, 0.8)), url('https://picsum.photos/seed/page-header/1920/400.jpg');">
+        <div class="container mx-auto px-5">
+            <h1 class="text-5xl mb-4" data-en="Our Programs" data-ar="برامجنا">Our Programs</h1>
+            <p class="text-xl max-w-3xl mx-auto" data-en="Comprehensive Islamic education programs for all ages and levels" data-ar="برامج تعليمية إسلامية شاملة لجميع الأعمار والمستويات">Comprehensive Islamic education programs for all ages and levels</p>
         </div>
     </section>
 
     <!-- Programs Section -->
-    <section class="programs">
-        <div class="container">
-            <div class="section-title">
-                <h2 data-en="Educational Programs" data-ar="البرامج التعليمية">Educational Programs</h2>
-                <p data-en="Choose from our range of programs designed to meet your learning needs" data-ar="اختر من مجموعة برامجنا المصممة لتلبية احتياجاتك التعليمية">Choose from our range of programs designed to meet your learning needs</p>
+    <section class="py-20 bg-gray-50">
+        <div class="container mx-auto px-5">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl text-primary mb-4" data-en="Educational Programs" data-ar="البرامج التعليمية">Educational Programs</h2>
+                <p class="text-lg max-w-3xl mx-auto" data-en="Choose from our range of programs designed to meet your learning needs" data-ar="اختر من مجموعة برامجنا المصممة لتلبية احتياجاتك التعليمية">Choose from our range of programs designed to meet your learning needs</p>
             </div>
             
             <!-- Quran Memorization Program -->
-            <div class="program-detail">
-                <div class="program-detail-content">
-                    <div class="program-detail-img">
-                        <img src="https://picsum.photos/seed/quran-memorization-detail/600/400.jpg" alt="Quran Memorization">
-                    </div>
-                    <div class="program-detail-text">
-                        <h3 data-en="Quran Memorization Program" data-ar="برنامج حفظ القرآن">Quran Memorization Program</h3>
-                        <p data-en="Memorization of the Qur'an for young ones and adults together. Our structured approach ensures effective memorization with proper Tajweed and understanding." data-ar="حفظ القرآن للصغار والكبار معًا. نهجنا المنظم يضمن الحفظ الفعال مع التجويد الصحيح والفهم.">Memorization of the Qur'an for young ones and adults together. Our structured approach ensures effective memorization with proper Tajweed and understanding.</p>
+            <div class="bg-white rounded-2xl overflow-hidden shadow-xl mb-12">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-0">
+                    <div class="order-2 lg:order-1 p-10">
+                        <h3 class="text-3xl mb-6 text-primary" data-en="Quran Memorization Program" data-ar="برنامج حفظ القرآن">Quran Memorization Program</h3>
+                        <p class="mb-6" data-en="Memorization of the Qur'an for young ones and adults together. Our structured approach ensures effective memorization with proper Tajweed and understanding." data-ar="حفظ القرآن للصغار والكبار معًا. نهجنا المنظم يضمن الحفظ الفعال مع التجويد الصحيح والفهم.">Memorization of the Qur'an for young ones and adults together. Our structured approach ensures effective memorization with proper Tajweed and understanding.</p>
                         
-                        <h4 data-en="Program Highlights:" data-ar="أبرز البرنامج:">Program Highlights:</h4>
-                        <ul>
+                        <h4 class="text-xl mb-3 text-secondary" data-en="Program Highlights:" data-ar="أبرز البرنامج:">Program Highlights:</h4>
+                        <ul class="list-disc list-inside mb-6 space-y-2">
                             <li data-en="One-on-one and group sessions" data-ar="جلسات فردية وجماعية">One-on-one and group sessions</li>
                             <li data-en="Daily revision and practice" data-ar="مراجعة وممارسة يومية">Daily revision and practice</li>
                             <li data-en="Progress tracking and assessment" data-ar="تتبع التقدم والتقييم">Progress tracking and assessment</li>
                             <li data-en="Certification upon completion" data-ar="شهادة عند الإنجاز">Certification upon completion</li>
                         </ul>
                         
-                        <h4 data-en="Schedule:" data-ar="الجدول الزمني:">Schedule:</h4>
-                        <p data-en="Monday - Friday: 4:00 PM - 7:00 PM" data-ar="الاثنين - الجمعة: 4:00 مساءً - 7:00 مساءً">Monday - Friday: 4:00 PM - 7:00 PM</p>
-                        <p data-en="Saturday: 9:00 AM - 1:00 PM" data-ar="السبت: 9:00 صباحًا - 1:00 مساءً">Saturday: 9:00 AM - 1:00 PM</p>
+                        <h4 class="text-xl mb-3 text-secondary" data-en="Schedule:" data-ar="الجدول الزمني:">Schedule:</h4>
+                        <p class="mb-2" data-en="Monday - Friday: 4:00 PM - 7:00 PM" data-ar="الاثنين - الجمعة: 4:00 مساءً - 7:00 مساءً">Monday - Friday: 4:00 PM - 7:00 PM</p>
+                        <p class="mb-6" data-en="Saturday: 9:00 AM - 1:00 PM" data-ar="السبت: 9:00 صباحًا - 1:00 مساءً">Saturday: 9:00 AM - 1:00 PM</p>
                         
-                        <h4 data-en="Fees:" data-ar="الرسوم:">Fees:</h4>
-                        <p data-en="$100 per month (3 days/week)" data-ar="100 دولار شهريًا (3 أيام في الأسبوع)">$100 per month (3 days/week)</p>
-                        <p data-en="$150 per month (5 days/week)" data-ar="150 دولار شهريًا (5 أيام في الأسبوع)">$150 per month (5 days/week)</p>
+                        <h4 class="text-xl mb-3 text-secondary" data-en="Fees:" data-ar="الرسوم:">Fees:</h4>
+                        <p class="mb-6" data-en="$100 per month (3 days/week)" data-ar="100 دولار شهريًا (3 أيام في الأسبوع)">$100 per month (3 days/week)</p>
                         
-                        <a href="contact.html" class="btn" data-en="Enroll Now" data-ar="سجل الآن">Enroll Now</a>
+                        <a href="contact.html" class="inline-block px-8 py-3 bg-primary text-white no-underline rounded-full font-semibold hover:bg-accent transition-all" data-en="Enroll Now" data-ar="سجل الآن">Enroll Now</a>
+                    </div>
+                    <div class="order-1 lg:order-2">
+                        <img src="https://picsum.photos/seed/quran-memorization-detail/600/400.jpg" alt="Quran Memorization" class="w-full h-full object-cover">
                     </div>
                 </div>
             </div>
             
             <!-- Ten Modes of Recitation Program -->
-            <div class="program-detail">
-                <div class="program-detail-content">
-                    <div class="program-detail-text">
-                        <h3 data-en="Ten Modes of Recitation Program" data-ar="برنامج القراءات العشر">Ten Modes of Recitation Program</h3>
-                        <p data-en="Learning the ten modes of Qur'an recitation with qualified teachers. Master the art of Quranic recitation according to authentic traditions." data-ar="تعلم القراءات العشر للقرآن مع معلمين مؤهلين. إتقان فن تلاوة القرآن وفقًا للتقاليد الأصيلة.">Learning the ten modes of Qur'an recitation with qualified teachers. Master the art of Quranic recitation according to authentic traditions.</p>
+            <div class="bg-white rounded-2xl overflow-hidden shadow-xl mb-12">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-0">
+                    <div>
+                        <img src="https://picsum.photos/seed/quran-recitation-detail/600/400.jpg" alt="Ten Modes of Recitation" class="w-full h-full object-cover">
+                    </div>
+                    <div class="p-10">
+                        <h3 class="text-3xl mb-6 text-primary" data-en="Ten Modes of Recitation Program" data-ar="برنامج القراءات العشر">Ten Modes of Recitation Program</h3>
+                        <p class="mb-6" data-en="Learning the ten modes of Qur'an recitation with qualified teachers. Master the art of Quranic recitation according to authentic traditions." data-ar="تعلم القراءات العشر للقرآن مع معلمين مؤهلين. إتقان فن تلاوة القرآن وفقًا للتقاليد الأصيلة.">Learning the ten modes of Qur'an recitation with qualified teachers. Master the art of Quranic recitation according to authentic traditions.</p>
                         
-                        <h4 data-en="Program Highlights:" data-ar="أبرز البرنامج:">Program Highlights:</h4>
-                        <ul>
+                        <h4 class="text-xl mb-3 text-secondary" data-en="Program Highlights:" data-ar="أبرز البرنامج:">Program Highlights:</h4>
+                        <ul class="list-disc list-inside mb-6 space-y-2">
                             <li data-en="Expert teachers in Qira'at" data-ar="معلمون خبراء في القراءات">Expert teachers in Qira'at</li>
                             <li data-en="Focus on Hafs 'an 'Asim and other major recitations" data-ar="التركيز على حفص عن عاصم والقراءات الرئيسية الأخرى">Focus on Hafs 'an 'Asim and other major recitations</li>
                             <li data-en="Practical application and correction" data-ar="التطبيق العملي والتصحيح">Practical application and correction</li>
                             <li data-en="Ijazah certification available" data-ar="شهادة الإجازة متاحة">Ijazah certification available</li>
                         </ul>
                         
-                        <h4 data-en="Schedule:" data-ar="الجدول الزمني:">Schedule:</h4>
-                        <p data-en="Tuesday & Thursday: 6:00 PM - 8:00 PM" data-ar="الثلاثاء والخميس: 6:00 مساءً - 8:00 مساءً">Tuesday & Thursday: 6:00 PM - 8:00 PM</p>
-                        <p data-en="Sunday: 10:00 AM - 12:00 PM" data-ar="الأحد: 10:00 صباحًا - 12:00 مساءً">Sunday: 10:00 AM - 12:00 PM</p>
+                        <h4 class="text-xl mb-3 text-secondary" data-en="Schedule:" data-ar="الجدول الزمني:">Schedule:</h4>
+                        <p class="mb-2" data-en="Tuesday & Thursday: 6:00 PM - 8:00 PM" data-ar="الثلاثاء والخميس: 6:00 مساءً - 8:00 مساءً">Tuesday & Thursday: 6:00 PM - 8:00 PM</p>
+                        <p class="mb-6" data-en="Sunday: 10:00 AM - 12:00 PM" data-ar="الأحد: 10:00 صباحًا - 12:00 مساءً">Sunday: 10:00 AM - 12:00 PM</p>
                         
-                        <h4 data-en="Fees:" data-ar="الرسوم:">Fees:</h4>
-                        <p data-en="$120 per month" data-ar="120 دولار شهريًا">$120 per month</p>
+                        <h4 class="text-xl mb-3 text-secondary" data-en="Fees:" data-ar="الرسوم:">Fees:</h4>
+                        <p class="mb-6" data-en="$120 per month" data-ar="120 دولار شهريًا">$120 per month</p>
                         
-                        <a href="contact.html" class="btn" data-en="Enroll Now" data-ar="سجل الآن">Enroll Now</a>
-                    </div>
-                    <div class="program-detail-img">
-                        <img src="https://picsum.photos/seed/quran-recitation-detail/600/400.jpg" alt="Ten Modes of Recitation">
+                        <a href="contact.html" class="inline-block px-8 py-3 bg-primary text-white no-underline rounded-full font-semibold hover:bg-accent transition-all" data-en="Enroll Now" data-ar="سجل الآن">Enroll Now</a>
                     </div>
                 </div>
             </div>
             
             <!-- Islamic Studies Program -->
-            <div class="program-detail">
-                <div class="program-detail-content">
-                    <div class="program-detail-img">
-                        <img src="https://picsum.photos/seed/islamic-studies-detail/600/400.jpg" alt="Islamic Studies">
-                    </div>
-                    <div class="program-detail-text">
-                        <h3 data-en="Islamic Studies Program" data-ar="برنامج الدراسات الإسلامية">Islamic Studies Program</h3>
-                        <p data-en="Primary and junior secondary level of Islamic education. Comprehensive curriculum covering Aqidah, Fiqh, Seerah, and Islamic history." data-ar="دراسات المرحلة الإبتدائية والإعدادية. منهج شامل يغطي العقيدة والفقه والسيرة والتاريخ الإسلامي.">Primary and junior secondary level of Islamic education. Comprehensive curriculum covering Aqidah, Fiqh, Seerah, and Islamic history.</p>
+            <div class="bg-white rounded-2xl overflow-hidden shadow-xl mb-12">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-0">
+                    <div class="order-2 lg:order-1 p-10">
+                        <h3 class="text-3xl mb-6 text-primary" data-en="Islamic Studies Program" data-ar="برنامج الدراسات الإسلامية">Islamic Studies Program</h3>
+                        <p class="mb-6" data-en="Primary and junior secondary level of Islamic education. Comprehensive curriculum covering Aqidah, Fiqh, Seerah, and Islamic history." data-ar="دراسات المرحلة الإبتدائية والإعدادية. منهج شامل يغطي العقيدة والفقه والسيرة والتاريخ الإسلامي.">Primary and junior secondary level of Islamic education. Comprehensive curriculum covering Aqidah, Fiqh, Seerah, and Islamic history.</p>
                         
-                        <h4 data-en="Program Highlights:" data-ar="أبرز البرنامج:">Program Highlights:</h4>
-                        <ul>
+                        <h4 class="text-xl mb-3 text-secondary" data-en="Program Highlights:" data-ar="أبرز البرنامج:">Program Highlights:</h4>
+                        <ul class="list-disc list-inside mb-6 space-y-2">
                             <li data-en="Age-appropriate curriculum" data-ar="منهج مناسب للعمر">Age-appropriate curriculum</li>
                             <li data-en="Interactive learning methods" data-ar="طرق تعليمية تفاعلية">Interactive learning methods</li>
                             <li data-en="Regular assessments and reports" data-ar="تقييمات وتقارير منتظمة">Regular assessments and reports</li>
                             <li data-en="Extracurricular Islamic activities" data-ar="أنشطة إسلامية لا منهجية">Extracurricular Islamic activities</li>
                         </ul>
                         
-                        <h4 data-en="Schedule:" data-ar="الجدول الزمني:">Schedule:</h4>
-                        <p data-en="Monday - Friday: 3:00 PM - 6:00 PM" data-ar="الاثنين - الجمعة: 3:00 مساءً - 6:00 مساءً">Monday - Friday: 3:00 PM - 6:00 PM</p>
+                        <h4 class="text-xl mb-3 text-secondary" data-en="Schedule:" data-ar="الجدول الزمني:">Schedule:</h4>
+                        <p class="mb-6" data-en="Monday - Friday: 3:00 PM - 6:00 PM" data-ar="الاثنين - الجمعة: 3:00 مساءً - 6:00 مساءً">Monday - Friday: 3:00 PM - 6:00 PM</p>
                         
-                        <h4 data-en="Fees:" data-ar="الرسوم:">Fees:</h4>
-                        <p data-en="$80 per month" data-ar="80 دولار شهريًا">$80 per month</p>
+                        <h4 class="text-xl mb-3 text-secondary" data-en="Fees:" data-ar="الرسوم:">Fees:</h4>
+                        <p class="mb-6" data-en="$80 per month" data-ar="80 دولار شهريًا">$80 per month</p>
                         
-                        <a href="contact.html" class="btn" data-en="Enroll Now" data-ar="سجل الآن">Enroll Now</a>
+                        <a href="contact.html" class="inline-block px-8 py-3 bg-primary text-white no-underline rounded-full font-semibold hover:bg-accent transition-all" data-en="Enroll Now" data-ar="سجل الآن">Enroll Now</a>
+                    </div>
+                    <div class="order-1 lg:order-2">
+                        <img src="https://picsum.photos/seed/islamic-studies-detail/600/400.jpg" alt="Islamic Studies" class="w-full h-full object-cover">
                     </div>
                 </div>
             </div>
@@ -161,35 +187,35 @@
     </section>
 
     <!-- Additional Programs -->
-    <section class="additional-programs">
-        <div class="container">
-            <div class="section-title">
-                <h2 data-en="Additional Programs" data-ar="برامج إضافية">Additional Programs</h2>
-                <p data-en="Specialized courses and workshops for enhanced learning" data-ar="دورات وورش عمل متخصصة للتعلم المحسن">Specialized courses and workshops for enhanced learning</p>
+    <section class="py-20">
+        <div class="container mx-auto px-5">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl text-primary mb-4" data-en="Additional Programs" data-ar="برامج إضافية">Additional Programs</h2>
+                <p class="text-lg max-w-3xl mx-auto" data-en="Specialized courses and workshops for enhanced learning" data-ar="دورات وورش عمل متخصصة للتعلم المحسن">Specialized courses and workshops for enhanced learning</p>
             </div>
-            <div class="program-cards">
-                <div class="program-card">
-                    <div class="program-card-img" style="background-image: url('https://picsum.photos/seed/arabic-language/400/300.jpg');"></div>
-                    <div class="program-card-content">
-                        <h3 data-en="Arabic Language Course" data-ar="دورة اللغة العربية">Arabic Language Course</h3>
-                        <p data-en="Learn Arabic reading, writing, and conversation" data-ar="تعلم القراءة والكتابة والمحادثة باللغة العربية">Learn Arabic reading, writing, and conversation</p>
-                        <a href="contact.html" class="btn program-btn" data-en="Learn More" data-ar="اعرف المزيد">Learn More</a>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white rounded-xl overflow-hidden shadow-md hover:shadow-2xl transform hover:-translate-y-2 transition-all">
+                    <div class="h-48 bg-cover bg-center" style="background-image: url('https://picsum.photos/seed/arabic-language/400/300.jpg');"></div>
+                    <div class="p-6">
+                        <h3 class="text-2xl mb-4 text-primary" data-en="Arabic Language Course" data-ar="دورة اللغة العربية">Arabic Language Course</h3>
+                        <p class="mb-5" data-en="Learn Arabic reading, writing, and conversation" data-ar="تعلم القراءة والكتابة والمحادثة باللغة العربية">Learn Arabic reading, writing, and conversation</p>
+                        <a href="contact.html" class="inline-block px-6 py-2 bg-primary text-white no-underline rounded-full font-medium hover:bg-accent transition-all program-btn" data-en="Learn More" data-ar="اعرف المزيد">Learn More</a>
                     </div>
                 </div>
-                <div class="program-card">
-                    <div class="program-card-img" style="background-image: url('https://picsum.photos/seed/islamic-finance/400/300.jpg');"></div>
-                    <div class="program-card-content">
-                        <h3 data-en="Islamic Finance Course" data-ar="دورة التمويل الإسلامي">Islamic Finance Course</h3>
-                        <p data-en="Understanding Islamic banking and finance principles" data-ar="فهم مبادئ البنوك والتمويل الإسلامي">Understanding Islamic banking and finance principles</p>
-                        <a href="contact.html" class="btn program-btn" data-en="Learn More" data-ar="اعرف المزيد">Learn More</a>
+                <div class="bg-white rounded-xl overflow-hidden shadow-md hover:shadow-2xl transform hover:-translate-y-2 transition-all">
+                    <div class="h-48 bg-cover bg-center" style="background-image: url('https://picsum.photos/seed/islamic-finance/400/300.jpg');"></div>
+                    <div class="p-6">
+                        <h3 class="text-2xl mb-4 text-primary" data-en="Islamic Finance Course" data-ar="دورة التمويل الإسلامي">Islamic Finance Course</h3>
+                        <p class="mb-5" data-en="Understanding Islamic banking and finance principles" data-ar="فهم مبادئ البنوك والتمويل الإسلامي">Understanding Islamic banking and finance principles</p>
+                        <a href="contact.html" class="inline-block px-6 py-2 bg-primary text-white no-underline rounded-full font-medium hover:bg-accent transition-all program-btn" data-en="Learn More" data-ar="اعرف المزيد">Learn More</a>
                     </div>
                 </div>
-                <div class="program-card">
-                    <div class="program-card-img" style="background-image: url('https://picsum.photos/seed/weekend-islamic/400/300.jpg');"></div>
-                    <div class="program-card-content">
-                        <h3 data-en="Weekend Islamic School" data-ar="مدرسة إسلامية عطلة نهاية الأسبوع">Weekend Islamic School</h3>
-                        <p data-en="Comprehensive Islamic education on weekends" data-ar="تعليم إسلامي شامل في عطلات نهاية الأسبوع">Comprehensive Islamic education on weekends</p>
-                        <a href="contact.html" class="btn program-btn" data-en="Learn More" data-ar="اعرف المزيد">Learn More</a>
+                <div class="bg-white rounded-xl overflow-hidden shadow-md hover:shadow-2xl transform hover:-translate-y-2 transition-all">
+                    <div class="h-48 bg-cover bg-center" style="background-image: url('https://picsum.photos/seed/weekend-islamic/400/300.jpg');"></div>
+                    <div class="p-6">
+                        <h3 class="text-2xl mb-4 text-primary" data-en="Weekend Islamic School" data-ar="مدرسة إسلامية عطلة نهاية الأسبوع">Weekend Islamic School</h3>
+                        <p class="mb-5" data-en="Comprehensive Islamic education on weekends" data-ar="تعليم إسلامي شامل في عطلات نهاية الأسبوع">Comprehensive Islamic education on weekends</p>
+                        <a href="contact.html" class="inline-block px-6 py-2 bg-primary text-white no-underline rounded-full font-medium hover:bg-accent transition-all program-btn" data-en="Learn More" data-ar="اعرف المزيد">Learn More</a>
                     </div>
                 </div>
             </div>
@@ -197,52 +223,50 @@
     </section>
 
     <!-- Footer -->
-    <footer>
-        <div class="container">
-            <div class="footer-content">
-                <div class="footer-widget">
-                    <h3 data-en="Al-Hidaya Institute" data-ar="معهد الهداية">Al-Hidaya Institute</h3>
-                    <p data-en="Empowering minds and hearts through Quranic education and Islamic teachings." data-ar="تمكين العقول والقلوب من خلال التعليم القرآني والتعاليم الإسلامية.">Empowering minds and hearts through Quranic education and Islamic teachings.</p>
-                    <div class="social-links">
-                        <a href="#"><i class="fab fa-facebook"></i></a>
-                        <a href="#"><i class="fab fa-twitter"></i></a>
-                        <a href="#"><i class="fab fa-instagram"></i></a>
-                        <a href="#"><i class="fab fa-youtube"></i></a>
+    <footer class="bg-gray-900 text-white py-12">
+        <div class="container mx-auto px-5">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <h3 class="text-xl mb-4 text-accent" data-en="Al-Furqan Institute" data-ar="معهد الفرقان">Al-Furqan Institute</h3>
+                    <p class="mb-4" data-en="Empowering minds and hearts through Quranic education and Islamic teachings." data-ar="تمكين العقول والقلوب من خلال التعليم القرآني والتعاليم الإسلامية.">Empowering minds and hearts through Quranic education and Islamic teachings.</p>
+                    <div class="flex gap-4">
+                        <a href="#" class="hover:text-accent transition-all"><i class="fab fa-facebook"></i></a>
+                        <a href="#" class="hover:text-accent transition-all"><i class="fab fa-twitter"></i></a>
+                        <a href="#" class="hover:text-accent transition-all"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="hover:text-accent transition-all"><i class="fab fa-youtube"></i></a>
                     </div>
                 </div>
-                <div class="footer-widget">
-                    <h3 data-en="Quick Links" data-ar="روابط سريعة">Quick Links</h3>
-                    <ul>
-                        <li><a href="index.html" data-en="Home" data-ar="الرئيسية">Home</a></li>
-                        <li><a href="about.html" data-en="About Us" data-ar="من نحن">About Us</a></li>
-                        <li><a href="programs.html" data-en="Programs" data-ar="البرامج">Programs</a></li>
-                        <li><a href="blog.html" data-en="Blog" data-ar="المدونة">Blog</a></li>
-                        <li><a href="contact.html" data-en="Contact" data-ar="اتصل بنا">Contact</a></li>
+                <div>
+                    <h3 class="text-xl mb-4 text-accent" data-en="Quick Links" data-ar="روابط سريعة">Quick Links</h3>
+                    <ul class="list-none">
+                        <li class="mb-2"><a href="index.html" class="text-gray-300 no-underline hover:text-accent transition-all" data-en="Home" data-ar="الرئيسية">Home</a></li>
+                        <li class="mb-2"><a href="about.html" class="text-gray-300 no-underline hover:text-accent transition-all" data-en="About Us" data-ar="من نحن">About Us</a></li>
+                        <li class="mb-2"><a href="programs.html" class="text-gray-300 no-underline hover:text-accent transition-all" data-en="Programs" data-ar="البرامج">Programs</a></li>
+                        <li class="mb-2"><a href="blog.html" class="text-gray-300 no-underline hover:text-accent transition-all" data-en="Blog" data-ar="المدونة">Blog</a></li>
+                        <li class="mb-2"><a href="contact.html" class="text-gray-300 no-underline hover:text-accent transition-all" data-en="Contact" data-ar="اتصل بنا">Contact</a></li>
                     </ul>
                 </div>
-                <div class="footer-widget">
-                    <h3 data-en="Programs" data-ar="البرامج">Programs</h3>
-                    <ul>
-                        <li><a href="programs.html" data-en="Quran Memorization" data-ar="حفظ القرآن">Quran Memorization</a></li>
-                        <li><a href="programs.html" data-en="Ten Modes of Recitation" data-ar="القراءات العشر">Ten Modes of Recitation</a></li>
-                        <li><a href="programs.html" data-en="Islamic Studies" data-ar="الدراسات الإسلامية">Islamic Studies</a></li>
-                        <li><a href="programs.html" data-en="Weekend Classes" data-ar="فصول عطلة نهاية الأسبوع">Weekend Classes</a></li>
-                        <li><a href="programs.html" data-en="Online Courses" data-ar="دورات عبر الإنترنت">Online Courses</a></li>
+                <div>
+                    <h3 class="text-xl mb-4 text-accent" data-en="Programs" data-ar="البرامج">Programs</h3>
+                    <ul class="list-none">
+                        <li class="mb-2"><a href="programs.html" class="text-gray-300 no-underline hover:text-accent transition-all" data-en="Quran Memorization" data-ar="حفظ القرآن">Quran Memorization</a></li>
+                        <li class="mb-2"><a href="programs.html" class="text-gray-300 no-underline hover:text-accent transition-all" data-en="Ten Modes of Recitation" data-ar="القراءات العشر">Ten Modes of Recitation</a></li>
+                        <li class="mb-2"><a href="programs.html" class="text-gray-300 no-underline hover:text-accent transition-all" data-en="Islamic Studies" data-ar="الدراسات الإسلامية">Islamic Studies</a></li>
+                        <li class="mb-2"><a href="programs.html" class="text-gray-300 no-underline hover:text-accent transition-all" data-en="Weekend Classes" data-ar="فصول عطلة نهاية الأسبوع">Weekend Classes</a></li>
+                        <li class="mb-2"><a href="programs.html" class="text-gray-300 no-underline hover:text-accent transition-all" data-en="Online Courses" data-ar="دورات عبر الإنترنت">Online Courses</a></li>
                     </ul>
                 </div>
-                <div class="footer-widget">
-                    <h3 data-en="Newsletter" data-ar="النشرة الإخبارية">Newsletter</h3>
-                    <p data-en="Subscribe to our newsletter for updates and news." data-ar="اشترك في نشرتنا الإخبارية للحصول على التحديثات والأخبار.">Subscribe to our newsletter for updates and news.</p>
-                    <form id="newsletterForm">
-                        <div class="form-group">
-                            <input type="email" placeholder="Your Email" required>
-                        </div>
-                        <button type="submit" class="btn" data-en="Subscribe" data-ar="اشترك">Subscribe</button>
+                <div>
+                    <h3 class="text-xl mb-4 text-accent" data-en="Newsletter" data-ar="النشرة الإخبارية">Newsletter</h3>
+                    <p class="mb-4" data-en="Subscribe to our newsletter for updates and news." data-ar="اشترك في نشرتنا الإخبارية للحصول على التحديثات والأخبار.">Subscribe to our newsletter for updates and news.</p>
+                    <form id="newsletterForm" class="flex flex-col gap-2">
+                        <input type="email" placeholder="Your Email" class="px-4 py-2 rounded-lg text-gray-800" required>
+                        <button type="submit" class="px-6 py-2 bg-accent text-primary rounded-full font-semibold hover:bg-white transition-all" data-en="Subscribe" data-ar="اشترك">Subscribe</button>
                     </form>
                 </div>
             </div>
-            <div class="footer-bottom">
-                <p data-en="&copy; 2023 Al-Hidaya Islamic Institute. All Rights Reserved." data-ar="&copy; 2023 معهد الهداية الإسلامي. جميع الحقوق محفوظة.">&copy; 2023 Al-Hidaya Islamic Institute. All Rights Reserved.</p>
+            <div class="text-center pt-8 border-t border-gray-700 text-sm">
+                <p data-en="&copy; 2023 Al-Furqan Islamic Institute. All Rights Reserved." data-ar="&copy; 2023 معهد الفرقان الإسلامي. جميع الحقوق محفوظة.">&copy; 2023 Al-Furqan Islamic Institute. All Rights Reserved.</p>
             </div>
         </div>
     </footer>
